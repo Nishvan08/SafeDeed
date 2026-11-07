@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Land Data — SafeDeed</title>
+  <meta name="description" content="Real open data for every district in Karnataka: taluks, villages, lakes and tanks, national highways, courts and revenue offices — from OpenStreetMap and Wikipedia." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3l11 4v7c0 7-4.7 13.4-11 15.6C9.7 27.4 5 21 5 14V7l11-4z' fill='%23E2654F'/%3E%3Cpath d='M11 16.2l3.4 3.4L22 12' stroke='%23140d0b' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=13" />
+</head>
+<body>
+  <div data-partial="banner"></div>
+  <header data-partial="nav"></header>
+
+  <section class="section section--sand section--tight">
+    <div class="container center">
+      <span class="eyebrow">Open data · Karnataka</span>
+      <h1 class="mt-1">Real land data,<br><span class="outline">every district.</span></h1>
+      <p class="lead center mt-2">
+        The real geography behind every Land Health Report: districts, taluks, villages, lakes and
+        tanks, national highways, courts and revenue offices. It comes from OpenStreetMap and official
+        district statistics, with no personal ownership records.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="ledger" id="totals"></div>
+      <p class="divider-note mt-2" id="generated"></p>
+    </div>
+  </section>
+
+  <!-- district table -->
+  <section class="section section--sand">
+    <div class="container">
+      <div class="center"><span class="eyebrow">All 31 districts</span><h2 class="mt-1">District statistics</h2>
+        <p class="lead center mt-1">Click a column to sort. Click a district to explore it below. The <b>OSM</b> and <b>Wiki</b> links open each district's source record.</p></div>
+      <div class="data-scroll mt-3">
+        <table class="verif-table" id="district-table">
+          <thead><tr>
+            <th data-sort="name">District</th>
+            <th data-sort="hq">Headquarters</th>
+            <th data-sort="pop" class="num">Population (2011)</th>
+            <th data-sort="area" class="num">Area (km²)</th>
+            <th data-sort="density" class="num">Density /km²</th>
+            <th data-sort="taluks" class="num">Taluks</th>
+            <th data-sort="places" class="num">Places</th>
+            <th data-sort="water" class="num">Water bodies</th>
+            <th data-sort="nh" class="num">NHs</th>
+            <th>Verify</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- explorer -->
+  <section class="section" id="explore">
+    <div class="container">
+      <div class="center"><span class="eyebrow">Explore</span><h2 class="mt-1">Search a district</h2></div>
+      <div class="card card--pad-lg mt-3">
+        <div class="explorer__bar">
+          <div class="field">
+            <label for="x-district">District</label>
+            <select class="select" id="x-district"></select>
+          </div>
+          <div class="field">
+            <label for="x-taluk">Taluk</label>
+            <select class="select" id="x-taluk"><option value="-1">All taluks</option></select>
+          </div>
+          <div class="field">
+            <label for="x-q">Search</label>
+            <input class="input" id="x-q" placeholder="Village, lake, office…" autocomplete="off" />
+          </div>
+        </div>
+        <div class="tabs mt-2" id="x-tabs">
+          <button type="button" class="chip is-on" data-tab="places">Villages &amp; places</button>
+          <button type="button" class="chip" data-tab="water">Lakes &amp; tanks</button>
+          <button type="button" class="chip" data-tab="offices">Revenue offices</button>
+          <button type="button" class="chip" data-tab="courts">Courts</button>
+        </div>
+        <p class="report__meta" id="x-summary">Loading…</p>
+        <p class="report__meta">Every row has a <b>source ↗</b> link that opens that exact record on OpenStreetMap: who mapped it, when, and how it has been edited. The coordinates link opens it on the map.</p>
+        <ul class="result-list mt-1" id="x-results"></ul>
+        <div class="mt-2" id="x-nh"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--sand section--tight">
+    <div class="container">
+      <div class="grid cols-2">
+        <div class="card">
+          <div class="card__icon" data-icon="file"></div>
+          <h3>Download the database</h3>
+          <p>One SQLite database plus a CSV for every table. Open it in Excel, Python or any SQL tool.</p>
+          <div class="tag-row mt-2">
+            <a class="tag" href="data/safedeed_real.db">safedeed_real.db</a>
+            <a class="tag" href="data/exports/districts.csv">districts.csv</a>
+            <a class="tag" href="data/exports/taluks.csv">taluks.csv</a>
+            <a class="tag" href="data/exports/places.csv">places.csv</a>
+            <a class="tag" href="data/exports/water_bodies.csv">water_bodies.csv</a>
+            <a class="tag" href="data/exports/national_highways.csv">national_highways.csv</a>
+            <a class="tag" href="data/exports/courts.csv">courts.csv</a>
+            <a class="tag" href="data/exports/revenue_offices.csv">revenue_offices.csv</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__icon" data-icon="shieldCheck"></div>
+          <h3>What's in, and what isn't</h3>
+          <p>
+            Everything here is public geography and official statistics. Who owns a plot, its charges and
+            court cases are personal records, so they are not collected. Those stay illustrative in the
+            demo reports.
+          </p>
+        </div>
+      </div>
+      <p class="divider-note mt-3" id="attribution"></p>
+    </div>
+  </section>
+
+  <footer data-partial="footer"></footer>
+
+  <script src="assets/js/icons.js?v=13"></script>
+  <script src="assets/data/real/index.js?v=13"></script>
+  <script src="assets/js/realdata.js?v=13"></script>
+  <script src="assets/js/ui.js?v=13"></script>
+  <script src="assets/js/landdata.js?v=13"></script>
+</body>
+</html>

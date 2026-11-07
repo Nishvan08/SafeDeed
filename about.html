@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About &amp; Impact — SafeDeed</title>
+  <meta name="description" content="SafeDeed's mission, team, and an illustrative impact dashboard: reports delivered, fraud attempts flagged, and the most common problems found in rural land records." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3l11 4v7c0 7-4.7 13.4-11 15.6C9.7 27.4 5 21 5 14V7l11-4z' fill='%23E2654F'/%3E%3Cpath d='M11 16.2l3.4 3.4L22 12' stroke='%23140d0b' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=13" />
+</head>
+<body>
+  <div data-partial="banner"></div>
+  <header data-partial="nav"></header>
+
+  <section class="section section--sand section--tight">
+    <div class="container center">
+      <span class="eyebrow">About</span>
+      <h1 class="mt-1">We're building the institution that lets land trust scale.</h1>
+      <p class="lead center mt-1">
+        Today, a plot of land in India is only as trustworthy as the person selling it to you. SafeDeed
+        replaces &ldquo;do I know this person?&rdquo; with &ldquo;what does the record say?&rdquo; — for
+        everyone, not just the well-connected.
+      </p>
+    </div>
+  </section>
+
+  <!-- mission -->
+  <section class="section">
+    <div class="container" style="max-width:820px">
+      <span class="eyebrow">Mission</span>
+      <h2 class="mt-1">Make land ownership legible and defensible for every Indian, regardless of who they know.</h2>
+      <p class="lead mt-2">
+        Two-thirds of India's civil litigation is about land. Behind that number are families who lost
+        land to a forged deed, smallholders pressured into hurried sales, and heirs who inherited a
+        court case instead of a field. The records exist — they're just fragmented, inconsistent, and
+        impossible for an ordinary person to read. SafeDeed does the reading, in a standard format, and
+        gives the people with the least protection the same tools as the people with the most.
+      </p>
+      <p class="lead mt-2">
+        We're starting in <strong>Karnataka</strong> — where Bhoomi and Kaveri make the core records
+        reachable and the peri-urban Bengaluru belt has the country's densest concentration of
+        conversion fraud and PTCL disputes. One state, done properly, then the next.
+      </p>
+      <blockquote class="quote mt-3">
+        &ldquo;Trust isn't prompted — it's architected.&rdquo;
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- impact dashboard -->
+  <section class="section section--sand" id="impact">
+    <div class="container">
+      <div class="center"><span class="eyebrow">Impact dashboard</span><h2 class="mt-1">Where SafeDeed has made a difference</h2></div>
+      <p class="divider-note center mt-2" style="display:inline-block;margin-inline:auto">Illustrative example data — this is a prototype, not live operational metrics.</p>
+
+      <div class="grid cols-4 mt-4" id="impact-headline"></div>
+
+      <div class="grid cols-2 mt-4">
+        <div class="card card--pad-lg">
+          <h3 class="mb-2">Most common problems found in rural records</h3>
+          <div id="impact-issues"></div>
+        </div>
+        <div class="card card--pad-lg">
+          <h3 class="mb-2">Land Health Reports delivered per month</h3>
+          <div id="impact-months"></div>
+        </div>
+        <div class="card card--pad-lg">
+          <h3 class="mb-2">Verdict split across all reports</h3>
+          <div id="impact-split"></div>
+          <div class="chart-legend" id="impact-split-legend"></div>
+        </div>
+        <div class="card card--pad-lg" style="display:flex;flex-direction:column;justify-content:center">
+          <h3 class="mb-2">What that adds up to</h3>
+          <p>Roughly <strong>1 in 7</strong> plots we check in Karnataka comes back High Risk — most often an undone mutation, a granted-land / PTCL flag, or land sold as sites that was never DC-converted. For landowners using the toolkit, the average record carries <strong>3.4 issues</strong> that would otherwise have stalled a sale or invited a dispute.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- team -->
+  <section class="section" id="team">
+    <div class="container">
+      <div class="center"><span class="eyebrow">Team</span><h2 class="mt-1">Who's building this</h2>
+        <p class="divider-note center mt-2" style="display:inline-block;margin-inline:auto">Placeholder bios — replace with your team's real details.</p>
+      </div>
+      <div class="grid cols-4 mt-4">
+        <div class="card bio"><div class="bio__avatar">N</div><h4>Nish</h4><div class="bio__role">Founder · Product &amp; Engineering</div><p>Builds deterministic backends with a narrative UI on top. Prior: TCS OPS Command Center.</p></div>
+        <div class="card bio"><div class="bio__avatar">A</div><h4>Team member</h4><div class="bio__role">Legal research &amp; state rules</div><p>Maps the state-by-state land laws that drive the legal-eligibility check.</p></div>
+        <div class="card bio"><div class="bio__avatar">B</div><h4>Team member</h4><div class="bio__role">Field operations</div><p>Recruits and rotates the local boundary-verification agents; runs the re-check sampling.</p></div>
+        <div class="card bio"><div class="bio__avatar">C</div><h4>Team member</h4><div class="bio__role">Design &amp; outreach</div><p>Owns how the report reads to a first-time buyer and a rural seller alike.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- vision -->
+  <section class="section section--ink">
+    <div class="container center">
+      <h2>Land trust in India today lives only in personal networks.</h2>
+      <p class="lead center mt-1" style="color:#d9cfc4">
+        We're building the institution that lets that trust scale — plot by plot, report by report,
+        until &ldquo;is the land really theirs?&rdquo; is a question you can just look up.
+      </p>
+      <div class="btn-row mt-3" style="justify-content:center">
+        <a class="btn btn--primary" href="check-a-plot.html">Check a Plot</a>
+        <a class="btn btn--light" href="for-landowners.html">Protect your land</a>
+      </div>
+    </div>
+  </section>
+
+  <footer data-partial="footer"></footer>
+
+  <script src="assets/js/icons.js?v=13"></script>
+  <script src="assets/js/data.js?v=13"></script>
+  <script src="assets/js/charts.js?v=13"></script>
+  <script src="assets/js/ui.js?v=13"></script>
+  <script src="assets/js/impact.js?v=13"></script>
+  <script>
+    // headline stat tiles
+    (function () {
+      var d = (window.SAFEDEED_DATA || {}).IMPACT;
+      var el = document.getElementById("impact-headline");
+      if (d && el) el.innerHTML = d.headline.map(function (s) {
+        return '<div class="stat card"><div class="stat__num">' + s.value + '</div><div class="stat__label">' + s.label + '</div></div>';
+      }).join("");
+    })();
+  </script>
+</body>
+</html>

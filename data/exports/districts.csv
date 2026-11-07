@@ -1,0 +1,32 @@
+﻿id,osm_relation_id,name,name_kn,former_name,code,headquarters,established,population_2011,area_sqkm,density_per_sqkm,wikidata,wikipedia
+1,2020666,Bagalkote,ಬಾಗಲಕೋಟೆ ಜಿಲ್ಲೆ,,BAG,Bagalkote,15 August 1997,1889752,6575.0,288.0,Q1910231,en:Bagalkot district
+2,2020692,Ballari,ಬಳ್ಳಾರಿ ಜಿಲ್ಲೆ,,BAL,Ballari,1 November 1956,1400970,4252.0,290.0,Q1791926,en:Ballari district
+3,2020648,Belagavi,ಬೆಳಗಾವಿ ಜಿಲ್ಲೆ,,BEL,Belgaum,1 November 1956,4779661,13415.0,356.0,Q815464,en:Belagavi district
+4,2020588,Bengaluru North,ಬೆಂಗಳೂರು ಉತ್ತರ,Bengaluru Rural,BEN,Doddaballapura,15 August 1986,990923,2259.0,431.0,Q806464,en:Bengaluru North district
+5,4458921,Bengaluru South,ಬೆಂಗಳೂರು ದಕ್ಷಿಣ,Ramanagara,BES,Ramanagara,10 September 2007,1082636,3556.0,308.0,Q427679,en:Bengaluru South district
+6,2020589,Bengaluru Urban,ಬೆಂಗಳೂರು ನಗರ,,BEU,Bengaluru,1 November 1956,9621551,2190.0,4393.0,Q806463,en:Bengaluru Urban district
+7,2020723,Bidar,ಬೀದರ್ ಜಿಲ್ಲೆ,,BID,Bidar,1 November 1956,1703300,5448.0,313.0,Q1790568,en:Bidar district
+8,2019940,Chamarajanagara,ಚಾಮರಾಜನಗರ ಜಿಲ್ಲೆ,,CHA,Chamarajanagar,15 August 1997,1020791,5101.0,181.0,Q862912,en:Chamarajanagar district
+9,4452723,Chikkaballapura,ಚಿಕ್ಕಬಳ್ಳಾಪುರ ಜಿಲ್ಲೆ,,CHI,Chikkaballapur,,1255104,4524.0,296.0,Q1072629,en:Chikkaballapura district
+10,2020603,Chikkamagaluru,ಚಿಕ್ಕಮಗಳೂರು ಜಿಲ್ಲೆ,,CHK,Chikmagalur,1 November 1956,1137961,7201.0,158.0,Q743077,en:Chikmagalur district
+11,2020623,Chitradurga,ಚಿತ್ರದುರ್ಗ ಜಿಲ್ಲೆ,,CHT,Chitradurga,1 November 1956,1659456,8440.0,197.0,Q165264,en:Chitradurga district
+12,2020528,Dakshina Kannada,ದಕ್ಷಿಣ ಕನ್ನಡ,,DAK,Mangaluru,1 November 1956,2089649,4560.0,430.0,Q950571,en:Dakshina Kannada
+13,4210083,Davanagere,ದಾವಣಗೆರೆ ಜಲ್ಲೆ,,DAV,Davanagere,15 August 1997,1643494,4460.0,370.0,Q1863214,
+14,2020668,Dharwad,ಧಾರವಾಡ ಜಿಲ್ಲೆ,,DHA,Dhārawaḍa,1 November 1956,1847023,4260.0,434.0,Q1790904,en:Dharwad district
+15,2020669,Gadag,ಗದಗ ಜಿಲ್ಲೆ,,GAD,Gadag,24 August 1997,1064570,4656.0,229.0,Q2353931,en:Gadag district
+16,2020605,Hassan,ಹಾಸನ ಜಿಲ್ಲೆ,,HAS,Hassan,1 November 1956,1776421,6814.0,261.0,Q956732,en:Hassan district
+17,2020670,Haveri,ಹಾವೇರಿ ಜಿಲ್ಲೆ,,HAV,Haveri,24 August 1997,1597668,4823.0,331.0,Q765481,en:Haveri district
+18,2020713,Kalaburagi,ಕಲಬುರಗಿ ಜಿಲ್ಲೆ,,KAL,Kalaburagi,1 November 1956,2566326,10951.0,234.0,Q2641873,en:Kalaburagi district
+19,2020511,Kodagu,ಕೊಡಗು,,KOD,Madikeri,1 November 1956,554519,4102.0,135.0,Q1553185,en:Kodagu district
+20,2020590,Kolar,ಕೋಲಾರ ಜಿಲ್ಲೆ,,KL,Kolāra,1 November 1956,1536401,3969.0,386.0,Q2509866,en:Kolar district
+21,2020693,Koppal,ಕೊಪ್ಪಳ ಜಿಲ್ಲೆ,,KOP,Koppal,24 August 1997,1389920,7189.0,250.0,Q956387,en:Koppal district
+22,2020591,Mandya,ಮಂಡ್ಯ ಜಿಲ್ಲೆ,,MAN,Mandya,1 November 1956,1805769,4961.0,364.0,Q2768290,en:Mandya district
+23,2020510,Mysuru,ಮೈಸೂರು ಜಿಲ್ಲೆ,,MYS,Mysuru,1 November 1956,3001127,6854.0,476.0,Q591781,en:Mysore district
+24,2020694,Raichur,ರಾಯಚೂರು ಜಿಲ್ಲೆ,,RAI,Raichur,1 November 1956,1928812,8440.0,228.0,Q1430830,en:Raichur district
+25,2020649,Shivamogga,ಶಿವಮೊಗ್ಗ ಜಿಲ್ಲೆ,,SHI,Shivamogga,1 November 1956,1752753,8477.0,207.0,Q2981389,
+26,2020624,Tumakuru,ತುಮಕೂರು ಜಿಲ್ಲೆ,,TUM,Tumakuru,1 November 1956,2678980,10597.0,253.0,Q1301635,en:Tumakuru district
+27,2020529,Udupi,ಉಡುಪಿ ಜಿಲ್ಲೆ,,UDU,Udupi,25 August 1997,1177361,3880.0,329.0,Q1483337,en:Udupi district
+28,2020650,Uttara Kannada,ಉತ್ತರ ಕನ್ನಡ,,UTK,Karwar,1 November 1956,1437169,10291.0,140.0,Q579205,en:Uttara Kannada
+29,12255259,Vijayanagara,ವಿಜಯನಗರ ಜಿಲ್ಲೆ,,VIJ,Hosapete,18 November 2020,1353628,5644.0,240.0,Q104876850,en:Vijayanagara district
+30,2020667,Vijayapura,ಬಿಜಾಪುರ ಜಿಲ್ಲೆ,,VIJ,Bijapur,1 November 1956,2177331,10498.0,210.0,Q83108,"en:Bijapur district, Karnataka"
+31,3686856,Yadgir,ಯಾದಗಿರಿ ಜಿಲ್ಲೆ,,YAD,Yadgir,30 December 2009,1174271,5234.0,224.0,Q1786949,en:Yadgir district

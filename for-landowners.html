@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>For Landowners — SafeDeed</title>
+  <meta name="description" content="Tools for small and rural landowners: a Record Health Check and fraud alerts — so you can protect your land before you ever try to sell it." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3l11 4v7c0 7-4.7 13.4-11 15.6C9.7 27.4 5 21 5 14V7l11-4z' fill='%23E2654F'/%3E%3Cpath d='M11 16.2l3.4 3.4L22 12' stroke='%23140d0b' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=13" />
+</head>
+<body>
+  <div data-partial="banner"></div>
+  <header data-partial="nav"></header>
+
+  <section class="section section--sand section--tight">
+    <div class="container center">
+      <span class="eyebrow">Seller Protection Toolkit · for smallholders</span>
+      <h1 class="mt-1">Protect your land before you ever try to sell it</h1>
+      <p class="lead center mt-1">
+        Most rural households have four or more land-record problems they don't know about. The time to
+        find them is now — not when a buyer's lawyer does and the sale stalls.
+        <strong>Currently available for Karnataka.</strong>
+      </p>
+    </div>
+  </section>
+
+  <!-- toolkit cards -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="grid cols-2">
+        <div class="card"><div class="card__icon" data-icon="fileCheck"></div><h3>Record Health Check</h3><p>Enter your plot and SafeDeed runs the same five checks a buyer would, then tells you what would stop a sale and what to fix first.</p></div>
+        <div class="card"><div class="card__icon" data-icon="bell"></div><h3>Fraud Alerts</h3><p>We watch for your plot's documents circulating elsewhere — an early signal that someone may be attempting a forged sale.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- record health check -->
+  <section class="section" id="record-check">
+    <div class="container" style="max-width:760px">
+      <div class="center"><span class="eyebrow">Record Health Check</span><h2 class="mt-1">Check my land records</h2>
+        <p class="lead center mt-1">The same five checks a buyer's report runs, from your side: what would stop a sale, what to fix, and what's already in order.</p></div>
+
+      <div class="card card--pad-lg mt-3">
+        <form id="record-form" novalidate>
+          <div class="form-grid cols-2">
+            <div class="field">
+              <label for="r-owner">Your name <span class="hint">(as on the RTC)</span></label>
+              <input class="input" id="r-owner" name="owner" placeholder="e.g. Lakshmamma K." required />
+            </div>
+            <div class="field">
+              <label for="r-survey">Survey / plot number</label>
+              <input class="input" id="r-survey" name="survey" placeholder="e.g. 45/2" required />
+            </div>
+            <div class="field">
+              <label for="r-district">District <span class="hint">(Karnataka)</span></label>
+              <select class="select" id="r-district" name="district" required>
+                <option value="">Select a district…</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="r-taluk">Taluk</label>
+              <select class="select" id="r-taluk" name="taluk" required>
+                <option value="">Pick a district first…</option>
+              </select>
+            </div>
+            <div class="field" style="grid-column:1/-1">
+              <label for="r-village">Village <span class="hint">(optional — real villages, start typing)</span></label>
+              <input class="input" id="r-village" name="village" list="r-village-list" autocomplete="off" placeholder="e.g. Sarjapura" />
+              <datalist id="r-village-list"></datalist>
+            </div>
+          </div>
+          <button class="btn btn--primary btn--block mt-3" type="submit">Run my health check</button>
+        </form>
+        <div class="mt-3">
+          <p class="hint" style="margin-bottom:8px">Try it as one of the sample owners:</p>
+          <div class="chips">
+            <button type="button" class="chip" data-owner-example="inherited" data-owner="Lakshmamma K."><b>Lakshmamma K.</b> · Sarjapura 45/2</button>
+            <button type="button" class="chip" data-owner-example="khata-not-transferred" data-owner="Ashwathamma"><b>Ashwathamma</b> · Hoskote 71/4</button>
+            <button type="button" class="chip" data-owner-example="clean-partition" data-owner="Devaraju M."><b>Devaraju M.</b> · Harohalli 145/3</button>
+            <button type="button" class="chip" data-owner-example="ptcl-current-bar" data-owner="Yellamma"><b>Yellamma</b> · Sidlaghatta 62/1</button>
+          </div>
+        </div>
+      </div>
+      <div id="record-proc" class="processing hidden mt-3"></div>
+      <div id="record-result" class="hidden mt-3"></div>
+    </div>
+  </section>
+
+
+  <!-- heir help -->
+  <section class="section">
+    <div class="container" style="max-width:820px">
+      <div class="center"><span class="eyebrow">If you've inherited a dispute</span><h2 class="mt-1">The Heir's path</h2></div>
+      <p class="lead center mt-2">
+        Inheriting land often means inheriting a messy paper trail and an unresolved claim. SafeDeed
+        helps you organize what you have, map the chain of title, and understand how strong your
+        position actually is — before anything goes to court.
+      </p>
+      <div class="center mt-3"><a class="btn btn--ghost" href="how-it-works.html">See how we work with lawyers →</a></div>
+    </div>
+  </section>
+
+  <section class="section section--ink section--tight">
+    <div class="container center">
+      <h2>Your land is your security. Don't let a paperwork gap take it.</h2>
+      <div class="btn-row mt-3" style="justify-content:center">
+        <a class="btn btn--primary" href="#record-check">Start with a Record Health Check</a>
+      </div>
+    </div>
+  </section>
+
+  <footer data-partial="footer"></footer>
+
+  <script src="assets/js/icons.js?v=13"></script>
+  <script src="assets/js/records.js?v=13"></script>
+  <script src="assets/data/real/index.js?v=13"></script>
+  <script src="assets/js/realdata.js?v=13"></script>
+  <script src="assets/js/checks.js?v=13"></script>
+  <script src="assets/js/report.js?v=13"></script>
+  <script src="assets/js/ui.js?v=13"></script>
+  <script src="assets/js/landowners.js?v=13"></script>
+</body>
+</html>

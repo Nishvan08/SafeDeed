@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SafeDeed — Know the land is really theirs</title>
+  <meta name="description" content="SafeDeed is an independent land-verification platform that produces a standardized Land Health Report for a plot of land — catching title fraud, disputes and boundary issues before a sale goes through. Live in Karnataka." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3l11 4v7c0 7-4.7 13.4-11 15.6C9.7 27.4 5 21 5 14V7l11-4z' fill='%23E2654F'/%3E%3Cpath d='M11 16.2l3.4 3.4L22 12' stroke='%23140d0b' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=13" />
+</head>
+<body>
+  <div data-partial="banner"></div>
+  <header data-partial="nav"></header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" data-topo>
+    <div class="container">
+      <div class="hero__grid">
+        <div>
+          <span class="eyebrow">Land title verification · Karnataka</span>
+          <h1>
+            <span class="line">Know the land</span>
+            <span class="line outline">is really</span>
+            <span class="line hl">theirs.</span>
+          </h1>
+          <p class="lead">
+            SafeDeed runs five independent checks on a plot — title, encumbrances, court cases, the
+            physical boundary and legal eligibility — and gives you one <strong>Land Health Report</strong>
+            before you sign anything. Small landowners get the same tools to protect what they own.
+          </p>
+          <div class="btn-row mt-3">
+            <a class="btn btn--primary" href="check-a-plot.html">Check a Plot <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="for-landowners.html">I own land to protect</a>
+          </div>
+          <p class="hero__fine"><b>&ldquo;A health check for land.&rdquo;</b> Independent of any buyer, seller or broker.</p>
+        </div>
+
+        <!-- animated survey map: boundary draws itself, gets stamped -->
+        <div class="survey" id="survey" aria-label="Animated example: a plot is checked and stamped with a verdict">
+          <div class="survey__map">
+            <svg id="survey-svg" viewBox="0 0 400 400" aria-hidden="true"></svg>
+            <div class="scanline" aria-hidden="true"></div>
+            <div class="survey__hud survey__hud--top">
+              <span><b id="hud-plot">SY. 32/4</b> · <span id="hud-place">SADAHALLI</span></span>
+              <span class="live-dot">DISHAANK LAYER</span>
+            </div>
+            <div class="survey__hud survey__hud--bottom">
+              <span id="hud-coord">13.2468°N · 77.7120°E</span>
+              <span id="hud-id">SD-BLR-3204</span>
+            </div>
+            <div class="stamp st-low" id="hero-stamp">
+              <span class="stamp__word" id="stamp-word">Verified</span>
+              <span class="stamp__sub" id="stamp-sub">Low risk</span>
+            </div>
+          </div>
+          <div class="survey__checks" id="survey-checks">
+            <div class="survey__check"><i>·</i>Title</div>
+            <div class="survey__check"><i>·</i>EC</div>
+            <div class="survey__check"><i>·</i>Courts</div>
+            <div class="survey__check"><i>·</i>Boundary</div>
+            <div class="survey__check"><i>·</i>Legal</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TICKER ===== -->
+  <div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker">
+      <div class="ticker__track" data-ticker>
+        <span class="ticker__item">RTC / Pahani</span>
+        <span class="ticker__item">Mutation Register</span>
+        <span class="ticker__item">Kaveri EC</span>
+        <span class="ticker__item">Dishaank</span>
+        <span class="ticker__item">11E Sketch</span>
+        <span class="ticker__item">eCourts</span>
+        <span class="ticker__item">PTCL</span>
+        <span class="ticker__item">DC Conversion</span>
+        <span class="ticker__item">Field Visit · GPS</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PROBLEM ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="center">
+        <span class="eyebrow">01 / Why this is broken</span>
+        <h2 class="mt-1">Land records can't be trusted.<br><span class="hl">So trust lives in who you know.</span></h2>
+      </div>
+      <div class="ledger mt-4">
+        <div class="ledger__cell" data-n="01">
+          <div class="ledger__num">2/3</div>
+          <div class="ledger__label">of all civil court cases in India are land and property disputes</div>
+        </div>
+        <div class="ledger__cell" data-n="02">
+          <div class="ledger__num" data-count="86" data-suffix="%">86%</div>
+          <div class="ledger__label">of Indian farmers are small or marginal — 1–2 fragmented acres on average</div>
+        </div>
+        <div class="ledger__cell" data-n="03">
+          <div class="ledger__num" data-count="4" data-suffix="+">4+</div>
+          <div class="ledger__label">unresolved land-record problems in a typical rural household — most don't know</div>
+        </div>
+        <div class="ledger__cell" data-n="04">
+          <div class="ledger__num" data-count="10" data-prefix="~" data-suffix="%">~10%</div>
+          <div class="ledger__label">of families in some villages hold complete documentation for their land</div>
+        </div>
+      </div>
+      <p class="lead center mt-4">
+        When formal records fail, people only buy land from someone they personally know. Those without
+        strong networks — especially rural sellers — are left exposed to fraud, land grabs and
+        litigation that outlives them and lands on their heirs.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== WHO THIS PROTECTS ===== -->
+  <section class="section section--sand">
+    <div class="container">
+      <div class="center"><span class="eyebrow">02 / Who this protects</span><h2 class="mt-1">One platform.<br>Two people to protect.</h2></div>
+      <div class="split mt-4">
+        <div class="split__col split__col--buyer">
+          <span class="sticker">Before you sign</span>
+          <h3><span class="orb" data-icon="shield"></span> The Buyer</h3>
+          <p>Buying land and worried about fake documents, forged signatures or a disputed title. Wants certainty before signing anything.</p>
+          <ul>
+            <li>An independent verdict — not the broker's word</li>
+            <li>Every check in one standardized report</li>
+            <li>Flagged issues explained in plain language</li>
+            <li>A verdict you can take to a lawyer or a family elder</li>
+          </ul>
+        </div>
+        <div class="split__col split__col--seller">
+          <span class="sticker sticker--sage">Built for smallholders</span>
+          <h3><span class="orb" data-icon="sprout"></span> The Rural Seller</h3>
+          <p>A small landowner with incomplete paperwork, vulnerable to pressure from brokers or having land grabbed with forged documents.</p>
+          <ul>
+            <li>A Record Health Check before you try to sell</li>
+            <li>Plain-language answers on what each record problem means</li>
+            <li>Fraud alerts if your documents surface elsewhere</li>
+            <li>Help organizing evidence if you've inherited a dispute</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="center"><span class="eyebrow">03 / How it works</span><h2 class="mt-1">Submit a plot.<br><span class="outline">Five checks.</span> One verdict.</h2></div>
+      <div class="timeline mt-4">
+        <div class="timeline__fill"></div>
+        <div class="tl-step">
+          <div class="tl-step__dot">1</div>
+          <span class="tl-step__tag">Minute 0</span>
+          <h3>Submit the plot</h3>
+          <p>District, taluk and survey number — and the seller's name if you have it. That's all we need to start.</p>
+        </div>
+        <div class="tl-step">
+          <div class="tl-step__dot">2</div>
+          <span class="tl-step__tag">Day 1–2</span>
+          <h3>We pull every record</h3>
+          <p>The RTC and mutation register, the Kaveri encumbrance certificate, eCourts and revenue proceedings — reconstructed into one chain.</p>
+          <div class="tag-row"><span class="tag">Bhoomi</span><span class="tag">Kaveri</span><span class="tag">eCourts</span></div>
+        </div>
+        <div class="tl-step">
+          <div class="tl-step__dot">3</div>
+          <span class="tl-step__tag">Day 2–4</span>
+          <h3>An agent walks the boundary</h3>
+          <p>A local field agent checks stones, encroachments and buffers against the Dishaank map and 11E sketch — GPS-tagged and photographed.</p>
+          <div class="tag-row"><span class="tag">Dishaank</span><span class="tag">11E</span><span class="tag">GPS photos</span></div>
+        </div>
+        <div class="tl-step">
+          <div class="tl-step__dot">4</div>
+          <span class="tl-step__tag">Day 5–7</span>
+          <h3>You get the verdict</h3>
+          <p>A Land Health Report with a stamped Low, Medium or High risk verdict, every finding, and exactly what to fix before you proceed.</p>
+        </div>
+      </div>
+      <div class="center mt-4"><a class="btn btn--primary" href="check-a-plot.html">Try the demo report →</a></div>
+    </div>
+  </section>
+
+  <!-- ===== INSIDE THE REPORT ===== -->
+  <section class="section section--sand">
+    <div class="container">
+      <div class="center"><span class="eyebrow">04 / The product</span><h2 class="mt-1">What's inside a<br>Land Health Report</h2></div>
+      <div class="bento mt-4">
+        <div class="card span-2">
+          <div class="card__icon" data-icon="link"></div>
+          <div class="bento__n">CHECK 01</div>
+          <h3>Chain of Title</h3>
+          <p>Ownership reconstructed transfer by transfer. Every link must be a registered document with a matching mutation entry — gaps, unregistered agreements and fabricated mother deeds get flagged.</p>
+          <div class="bento__src"><span class="tag">RTC / Pahani</span><span class="tag">Mutation Register</span><span class="tag">Kaveri deeds</span></div>
+        </div>
+        <div class="card">
+          <div class="card__icon" data-icon="lock"></div>
+          <div class="bento__n">CHECK 02</div>
+          <h3>Encumbrances</h3>
+          <p>Every charge, lien and court attachment — and whether it was ever formally cancelled.</p>
+          <div class="bento__src"><span class="tag">Kaveri EC · 30 yrs</span></div>
+        </div>
+        <div class="card">
+          <div class="card__icon" data-icon="scale"></div>
+          <div class="bento__n">CHECK 03</div>
+          <h3>Litigation</h3>
+          <p>Civil suits, PTCL restoration appeals and revenue proceedings on the plot or its owners.</p>
+          <div class="bento__src"><span class="tag">eCourts</span><span class="tag">AC / Tahsildar</span></div>
+        </div>
+        <div class="card">
+          <div class="card__icon" data-icon="mapPin"></div>
+          <div class="bento__n">CHECK 04</div>
+          <h3>Boundary</h3>
+          <p>What's on the ground versus the map — encroachments, lake and rajakaluve buffers.</p>
+          <div class="bento__src"><span class="tag">Dishaank</span><span class="tag">Field visit</span></div>
+        </div>
+        <div class="card">
+          <div class="card__icon" data-icon="landmark"></div>
+          <div class="bento__n">CHECK 05</div>
+          <h3>Legal Eligibility</h3>
+          <p>Conversion status, granted-land rules and acquisition notices — can this land legally be sold to you?</p>
+          <div class="bento__src"><span class="tag">KLR Act</span><span class="tag">PTCL Act</span></div>
+        </div>
+        <div class="card card--accent span-3">
+          <div class="bento__n">THE VERDICT</div>
+          <h3>One stamped risk score</h3>
+          <p>The five checks roll up into a single verdict with a plain-language explanation — built to be handed to a lawyer or a family elder without further translation.</p>
+          <div class="verdict-row">
+            <span class="mini-stamp" style="color:var(--risk-low)">Verified</span>
+            <span class="mini-stamp" style="color:var(--risk-med)">Caution</span>
+            <span class="mini-stamp" style="color:var(--risk-high)">Do not proceed</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHERE WE OPERATE ===== -->
+  <section class="section">
+    <div class="container center">
+      <span class="eyebrow">05 / Where we operate</span>
+      <h2 class="mt-1">Live in <span class="hl">Karnataka.</span></h2>
+      <p class="lead mt-2">
+        Starting with the peri-urban belt around Bengaluru — where conversion fraud and granted-land
+        disputes are most common, and where Bhoomi and Kaveri make the core records reachable.
+      </p>
+      <div class="districts mt-3">
+        <span class="district is-live">Bengaluru Urban</span>
+        <span class="district is-live">Bengaluru North</span>
+        <span class="district is-live">Bengaluru South</span>
+        <span class="district is-live">Kolar</span>
+        <span class="district is-live">Chikkaballapura</span>
+        <span class="district is-live">Tumakuru</span>
+        <span class="district is-live">Mandya</span>
+        <span class="district is-live">Mysuru</span>
+        <span class="district is-next">Maharashtra — next</span>
+      </div>
+      <p class="mt-3"><a class="btn btn--ghost btn--sm" href="land-data.html">Explore real data for all 31 districts →</a></p>
+      <p class="divider-note mt-3" style="display:inline-block">Student venture project, presented at KRITI, BITS Pilani SVC. Working prototype on illustrative sample data.</p>
+    </div>
+  </section>
+
+  <!-- ===== CLOSING CTA ===== -->
+  <section class="section section--ink" data-topo>
+    <div class="container center">
+      <h2 class="mega">Land trust lives in<br><span class="outline">personal networks.</span></h2>
+      <p class="lead mt-2">We're building the institution that lets that trust scale.</p>
+      <div class="btn-row mt-3">
+        <a class="btn btn--primary" href="check-a-plot.html">Check a Plot →</a>
+        <a class="btn btn--light" href="how-it-works.html">See the methodology</a>
+      </div>
+    </div>
+  </section>
+
+  <footer data-partial="footer"></footer>
+
+  <script src="assets/js/icons.js?v=13"></script>
+  <script src="assets/js/ui.js?v=13"></script>
+  <script src="assets/js/home.js?v=13"></script>
+</body>
+</html>

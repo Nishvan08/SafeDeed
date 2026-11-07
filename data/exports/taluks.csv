@@ -1,0 +1,237 @@
+﻿id,osm_relation_id,district_id,name,osm_name,name_kn,wikidata
+1,3746229,1,Badami,Badami taluku,ಬಾದಾಮಿ ತಾಲೂಕು,Q12934744
+2,4753195,1,Bagalakote,Bagalakote taluk,ಬಾಗಲಕೋಟೆ ತಾಲೂಕು,Q25564740
+3,3746230,1,Bilagi,Bilagi,ಬೀಳಗಿ ತಾಲೂಕು,Q12935100
+4,14932294,1,Guledgudda,Guledgudda taluku,ಗುಳೇದಗುಡ್ಡ ತಾಲೂಕು,Q123257371
+5,3746231,1,Hunagunda,Hunagunda taluku,ಹುನಗುಂದ ತಾಲೂಕು,Q12947621
+6,14932293,1,Ilkal,Ilkal taluka,ಇಲಕಲ್ಲ ತಾಲೂಕು,Q123257411
+7,3746232,1,Jamakhandi,Jamakhandi taluku,ಜಮಖಂಡಿ ತಾಲೂಕು,Q13159331
+8,3746233,1,Mudhola,Mudhola taluku,ಮುಧೋಳ ತಾಲೂಕು,Q12938799
+9,14932295,1,Rabakavi Banahatti,Rabakavi Banahatti taluku,ರಬಕವಿ ಬನಹಟ್ಟಿ ತಾಲೂಕು,Q62917309
+10,4089763,2,Bellary,Bellary taluk,ಬಳ್ಳಾರಿ ತಾಲೂಕು,Q123257449
+11,14933139,2,Kampli,Kampli taluk,ಕಂಪ್ಲಿ ತಾಲೂಕು,Q123257378
+12,14933140,2,Kurugodu,Kurugodu taluk,ಕುರುಗೊಡು ತಾಲೂಕು,Q123257443
+13,4089768,2,Sanduru,Sanduru taluk,ಸಂಡೂರು ತಾಲೂಕು,Q123257384
+14,4089769,2,Siruguppa,Siruguppa taluku,ಶಿರುಗುಪ್ಪ ತಾಲೂಕು,Q25566198
+15,3771404,3,Athani,Athani taluku,ಅಥಣಿ ತಾಲೂಕು,Q19882143
+16,3773897,3,Bailahongala,Bailahongala taluku,ಬೈಲಹೊಂಗಲ ತಾಲೂಕು,Q13119366
+17,3773898,3,Belagavi,Belagavi taluku,ಬೆಳಗಾವಿ ತಾಲೂಕು,Q19809627
+18,3771405,3,Chikodi,Chikodi taluk,ಚಿಕ್ಕೋಡಿ ತಾಲೂಕು,Q25566115
+19,3773899,3,Gokak,Gokak taluku,ಗೋಕಾಕ ತಾಲೂಕು,Q19806523
+20,3773900,3,Hukkeri,Hukkeri taluk,ಹುಕ್ಕೇರಿ ತಾಲೂಕು,Q25566136
+21,14932429,3,Kagawada,Kagawada taluku,ಅಥಣಿ ತಾಲೂಕು,Q25566137
+22,3773901,3,Khanapura,Khanapura taluku,ಖಾನಾಪುರ ತಾಲೂಕು,Q19806250
+23,14932425,3,Kitturu,Kitturu taluku,ಕಿತ್ತೂರು ತಾಲೂಕು,Q25566138
+24,14932427,3,Mudalagi,Mudalagi taluku,ಮುಡಲಗಿ ತಾಲೂಕು,Q25566117
+25,14932428,3,Nippani,Nippani taluka,ಚಿಕ್ಕೋಡಿ ತಾಲೂಕು,Q25566135
+26,3773902,3,Ramadurga,Ramadurga taluku,ರಾಮದುರ್ಗ ತಾಲೂಕು,Q19812644
+27,3771406,3,Raybag,Raybag taluk,ರಾಯಬಾಗ ತಾಲೂಕು,Q25566125
+28,3773903,3,Savadatti,Savadatti taluku,ಸವದತ್ತಿ ತಾಲೂಕು,Q13122193
+29,14932426,3,Yaragatti,Yaragatti taluku,ಸವದತ್ತಿ ತಾಲೂಕು,Q123257436
+30,16742307,4,Devanahalli,Devanahalli taluku,ಯಲಹಂಕ ತಾಲೂಕು,Q123257453
+31,4458925,4,Doddaballapura,Doddaballapura taluk,ದೊಡ್ಡಬಳ್ಳಾಪುರ ತಾಲೂಕು,Q123257439
+32,4458926,4,Hosakote,Hosakote taluk,ಹೊಸಕೋಟೆ ತಾಲೂಕು,Q123257361
+33,4458929,4,Nelamangala,Nelamangala taluk,ನೆಲಮಂಗಲ ತಾಲೂಕು,Q25565573
+34,4458922,5,Channapattana,Channapattana taluk,ಚನ್ನಪಟ್ಟಣ ತಾಲೂಕು,Q123257434
+35,14934823,5,Harohalli,Harohalli taluk,ಹಾರೋಹಳ್ಳಿ,Q123257445
+36,4458927,5,Kanakapura,Kanakapura taluk,ಕನಕಪುರ ತಾಲೂಕು,Q25565588
+37,4458928,5,Magadi,Magadi taluku,ಮಾಗಡಿ ತಾಲೂಕು,Q25565591
+38,4458930,5,Ramanagara,Ramanagara taluk,ರಾಮನಗರ ತಾಲೂಕು,Q25565590
+39,10594819,6,Anekal,Anekal,ಆನೇಕಲ್,Q20196111
+40,10594856,6,Bengaluru East,Bangalore East,ಬೆಂಗಳೂರು ಪೂರ್ವ,Q123257387
+41,10594855,6,Bengaluru North,Bangalore North,ಬೆಂಗಳೂರು ಉತ್ತರ,Q123257391
+42,10594857,6,Bengaluru South,Bangalore South,ಬೆಂಗಳೂರು ದಕ್ಷಿಣ,Q123257362
+43,14934841,6,Yelahanka,Yelahanka taluku,ಯಲಹಂಕ ತಾಲೂಕು,Q123257425
+44,3671453,7,Aurad,Aurad taluku,ಔರಾದ್ ತಾಲೂಕು,Q25566229
+45,3671454,7,Basavakalyana,Basavakalyana taluku,ಬಸವಕಲ್ಯಾಣ ತಾಲೂಕು,Q25566201
+46,3671455,7,Bhalki,Bhalki taluku,ಭಾಲ್ಕಿ ತಾಲೂಕು,Q25566210
+47,3671456,7,Bidar,Bidar taluku,ಬೀದರ್ ತಾಲೂಕು,Q19600480
+48,14930507,7,Chittaguppa,Chittaguppa taluku,ಚಿಟಗುಪ್ಪಾ,Q123257451
+49,14930488,7,Hulasura,Hulasura taluku,ಹುಲಸೂರ ತಾಲೂಕು,Q123257365
+50,3671460,7,Humanabad,Humanabad taluku,ಹುಮನಾಬಾದ್ ತಾಲೂಕು,Q25566228
+51,14930481,7,Kamalnagar,Kamalnagar taluku,ಕಮಲನಗರ ತಾಲೂಕು,Q123257370
+52,4489558,8,Chamarajanagara,Chamarajanagara taluk,ಚಾಮರಾಜನಗರ ತಾಲೂಕು,Q25566276
+53,4489559,8,Gundlupet,Gundlupet taluk,ಗುಂಡ್ಲುಪೇಟೆ ತಾಲೂಕು,Q123257442
+54,13261283,8,Hanur,Hanur taluk,ಹನೂರು ತಾಲೂಕು,Q123257403
+55,4489562,8,Kollegala,Kollegala taluk,ಕೊಳ್ಳೇಗಾಲ ತಾಲೂಕು,Q25566284
+56,4489568,8,Yalanduru,Yalanduru taluk,ಯಳಂದೂರು ತಾಲೂಕು,Q123257437
+57,4452724,9,Bagepalli,Bagepalli taluk,ಬಾಗೇಪಲ್ಲಿ ತಾಲೂಕು,Q25566537
+58,4452726,9,Chikkaballapura,Chikkaballapura taluk,ಚಿಕ್ಕಬಳ್ಳಾಪುರ ತಾಲೂಕು,Q25566522
+59,4452727,9,Chintamani,Chintamani taluk,ಚಿಂತಾಮಣಿ ತಾಲೂಕು,Q15209769
+60,4452728,9,Gauribidanuru,Gauribidanuru taluk,ಗೌರಿಬಿದನೂರು ತಾಲೂಕು,Q25566527
+61,4452729,9,Gudibande,Gudibande taluk,ಗುಡಿಬಂಡೆ ತಾಲೂಕು,Q25566539
+62,4452733,9,Sidlaghatta,Sidlaghatta taluk,ಶಿಡ್ಲಘಟ್ಟ ತಾಲೂಕು,Q25566535
+63,14934565,10,Ajjampura,Ajjampura taluku,ಅಜ್ಜಂಪುರ ತಾಲೂಕು,Q123257376
+64,4433758,10,Chikkamagaluru,Chikkamagaluru taluku,ಚಿಕ್ಕಮಗಳೂರು ತಾಲೂಕು,Q15718121
+65,4433759,10,Kaduru,Kaduru taluk,ಕಡೂರು ತಾಲೂಕು,Q25566304
+66,14934566,10,Kalasa,Kalasa taluk,ಕಾಳಗಿ ತಾಲೂಕು,Q123257428
+67,4433760,10,Koppa,Koppa taluk,ಕೊಪ್ಪ ತಾಲೂಕು,Q25566306
+68,4433761,10,Mudigere,Mudigere taluk,ಮೂಡಿಗೆರೆ ತಾಲೂಕು,Q25566308
+69,4433762,10,Narasimharajapura,Narasimharajapura taluk,ನರಸಿಂಹರಾಜಪುರ ತಾಲೂಕು,Q25566320
+70,4433763,10,Sringeri,Sringeri taluku,ಶೃಂಗೇರಿ ತಾಲೂಕು,Q25566321
+71,4433764,10,Tarikere,Tarikere taluku,ತರಿಕೆರೆ ತಾಲೂಕು,Q25566322
+72,4210084,11,Challakere,Challakere taluku,ಚಳ್ಳಕೆರೆ ತಾಲೂಕು,Q25565627
+73,4210086,11,Chitradurga,Chitradurga taluku,ಚಿತ್ರದುರ್ಗ ತಾಲೂಕು,Q123257373
+74,4210090,11,Hiriyuru,Hiriyuru taluk,ಹಿರಿಯೂರು ತಾಲೂಕು,Q25565646
+75,4210091,11,Holalkere,Holalkere taluk,ಹೊಳಲ್ಕೆರೆ ತಾಲೂಕು,Q25565648
+76,4210093,11,Hosadurga,Hosadurga taluku,ಹೊಸದುರ್ಗ ತಾಲೂಕು,Q25565651
+77,4210095,11,Molakalmuru,Molakalmuru taluku,ಮೊಳಕಾಲ್ಮೂರು ತಾಲೂಕು,Q25565652
+78,3805146,12,Bantwal,Bantwal taluk,ಬಂಟ್ವಾಳ ತಾಲೂಕು,Q4857276
+79,4472105,12,Beltangadi,Beltangadi taluk,ಬೆಳ್ತಂಗಡಿ ತಾಲೂಕು,Q16254150
+80,14934701,12,Kadaba,Kadaba taluk,ಕಡಬ ತಾಲೂಕು,Q123257448
+81,3804915,12,Mangaluru,Mangaluru taluk,ಮಂಗಳೂರು ತಾಲೂಕು,Q123257429
+82,14934703,12,Moodabidri,Moodabidri taluk,ಮೂಡಬಿದಿರೆ ತಾಲೂಕು,Q123257423
+83,14934704,12,Mulki,Mulki taluk,ಮುಲ್ಕಿ,Q123257404
+84,4472106,12,Putturu,Putturu taluk,ಪುತ್ತೂರು ತಾಲೂಕು,Q7262501
+85,4472107,12,Sulya,Sulya taluk,ಸುಳ್ಯ ತಾಲೂಕು,Q7636363
+86,14934702,12,Ullala,Ullala taluk,ಉಳ್ಳಾಲ ತಾಲೂಕು,Q123257438
+87,4210085,13,Channagiri,Channagiri taluku,ಚನ್ನಗಿರಿ ತಾಲೂಕು,Q25566352
+88,4210087,13,Davanagere,Davanagere Taluku,ದಾವಣಗೆರೆ ತಾಲೂಕು,Q123257426
+89,4210089,13,Harihara,Harihara taluku,ಹರಿಹರ ತಾಲೂಕು,Q123257395
+90,4210092,13,Honnali,Honnali taluku,ಹೊನ್ನಾಳಿ ತಾಲೂಕು,Q25566367
+91,4210094,13,Jagaluru,Jagaluru taluku,ಜಗಳೂರು ತಾಲೂಕು,Q25566368
+92,14934137,13,Nyamathi,Nyamathi taluku,ನ್ಯಾಮತಿ ತಾಲೂಕು,Q123257406
+93,14934151,14,Alnavara,Alnavara taluku,ಅಳ್ನಾವರ ತಾಲೂಕು,Q123257413
+94,14934153,14,Annigeri,Annigeri taluku,ಅಣ್ಣಿಗೇರಿ ತಾಲೂಕು,Q123257417
+95,4167052,14,Dharawada,Dharawada taluku,ಧಾರವಾಡ ತಾಲೂಕು,Q123257424
+96,4167053,14,Hubballi,Hubballi Taluku,ಹುಬ್ಬಳ್ಳಿ ತಾಲೂಕು,Q16252371
+97,14934152,14,Hubballi Urban,Hubballi Urban Taluku,ಹುಬ್ಬಳ್ಳಿ ಗ್ರಾಮಂತಾರ,Q123257410
+98,4167054,14,Kalaghatagi,Kalaghatagi taluku,ಕಲಘಟಗಿ ತಾಲೂಕು,Q25566385
+99,4167055,14,Kundagola,Kundagola taluku,ಕುಂದಗೋಳ ತಾಲೂಕು,Q25566386
+100,4167056,14,Navalagunda,Navalagunda taluku,ನವಲಗುಂದ ತಾಲೂಕು,Q25566388
+101,4155661,15,Gadag,Gadag taluk,ಗದಗ ತಾಲೂಕು,Q123257397
+102,14932494,15,Gajendragad,Gajendragad taluku,ಗಜೇಂದ್ರಗಡ ತಾಲೂಕು,Q123257389
+103,14932495,15,Lakshmeshvara,Lakshmeshvara taluku,ಲಕ್ಷ್ಮೇಶ್ವರ ತಾಲೂಕು,Q123257420
+104,4155662,15,Mundargi,Mundargi taluku,ಮುಂಡರಗಿ ತಾಲೂಕು,Q25566403
+105,4155663,15,Naragunda,Naragunda taluk,ನರಗುಂದ ತಾಲೂಕು,Q25566402
+106,4155664,15,Rona,Rona taluku,ರೋಣ ತಾಲೂಕು,Q25566404
+107,4155665,15,Shirahatti,Shirahatti taluku,ಶಿರಹಟ್ಟಿ ತಾಲೂಕು,Q25566407
+108,4466588,16,Aluru,Aluru taluk,ಆಲೂರು ತಾಲೂಕು,Q123257366
+109,4466589,16,Arakalagudu,Arakalagudu taluk,ಅರಕಲಗೂಡು ತಾಲೂಕು,Q20178651
+110,4466590,16,Arasikere,Arasikere taluku,ಅರಸೀಕೆರೆ ತಾಲೂಕು,Q20178750
+111,4466591,16,Beluru,Beluru taluk,ಬೇಲೂರು ತಾಲೂಕು,Q123257432
+112,4466592,16,Channarayapattana,Channarayapattana taluk,ಚನ್ನರಾಯಪಟ್ಟಣ ತಾಲೂಕು,Q26794734
+113,4466593,16,Hasana,Hasana taluk,ಹಾಸನ ತಾಲೂಕು,Q25566446
+114,4466594,16,Hole Narasipura,Hole Narasipura taluk,ಹೊಳೆ ನರಸೀಪುರ ತಾಲೂಕು,Q25566468
+115,4466595,16,Sakaleshapura,Sakaleshapura taluk,ಸಕಲೇಶಪುರ ತಾಲೂಕು,Q25564759
+116,4198126,17,Byadagi,Byadagi taluk,ಬ್ಯಾಡಗಿ ತಾಲೂಕು,Q25566471
+117,4198127,17,Hanagal,Hanagal taluk,ಹಾನಗಲ್ ತಾಲೂಕು,Q123257427
+118,4198128,17,Haveri,Haveri taluku,ಹಾವೇರಿ ತಾಲೂಕು,Q123257363
+119,4198129,17,Hirekeruru,Hirekeruru taluk,ಹಿರೇಕೆರೂರು ತಾಲೂಕು,Q25566485
+120,4198130,17,Ranebennuru,Ranebennuru taluk,ರಾಣೆಬೆನ್ನೂರು ತಾಲೂಕು,Q25566466
+121,14934178,17,Rattihalli,Rattihalli taluk,ರಟ್ಟೀಹಳ್ಳಿ ತಾಲೂಕು,Q123257452
+122,4198131,17,Savanura,Savanura taluk,ಸವಣೂರ ತಾಲೂಕು,Q25566486
+123,4198132,17,Shiggaon,Shiggaon taluk,ಶಿಗ್ಗಾವಿ ತಾಲೂಕು,Q25566489
+124,3671450,18,Afzalpura,Afzalpura taluku,ಅಫ್ಜಲಪುರ ತಾಲೂಕು,Q12913893
+125,3671451,18,Alanda,Alanda taluku,ಆಳಂದ ತಾಲೂಕು,Q12915163
+126,3671457,18,Chincholi,Chincholi taluku,ಚಿಂಚೋಳಿ ತಾಲೂಕು,Q12923302
+127,3671458,18,Chitapura,Chitapura taluku,ಚಿತಾಪುರ ತಾಲೂಕು,Q25565608
+128,3671461,18,Jevargi,Jevargi taluku,ಜೇವರ್ಗಿ ತಾಲೂಕು,Q25565605
+129,3671459,18,Kalaburagi,Kalaburagi taluku,ಗುಲ್ಬರ್ಗ ತಾಲೂಕು,Q123257444
+130,14931231,18,Kalagi,Kalagi taluku,ಕಾಳಗಿ ತಾಲೂಕು,Q123257401
+131,14931164,18,Kamalapura,Kamalapura Taluku,ಕಮಲಾಪುರ ತಾಲೂಕು,Q123257383
+132,3671462,18,Sedam,Sedam taluku,ಸೇಡಂ ತಾಲೂಕು,Q12946251
+133,14931214,18,Shahabad,Shahabad taluku,ಶಹಾಬಾದ್ ತಾಲೂಕು,Q123257392
+134,14931186,18,Yadrami,Yadrami taluku,ಯದ್ರಾಮಿ ತಾಲೂಕು,Q123257433
+135,14934764,19,Kushalanagar,Kushalanagar taluku,ಕುಶಾಲನಗರ ತಾಲೂಕು,Q123257386
+136,4472731,19,Madikeri,Madikeri taluku,ಮಡಿಕೇರಿ ತಾಲೂಕು,Q25566491
+137,14934763,19,Ponnampete,Ponnampete taluk,ಪೊನ್ನಂಪೇಟೆ ತಾಲೂಕು,Q112057542
+138,4472732,19,Somawarpet,Somawarpet taluk,ಸೋಮವಾರಪೇಟೆ ತಾಲೂಕು,Q25566494
+139,4472733,19,Virajpet,Virajpet taluk,ವಿರಾಜಪೇಟೆ ತಾಲೂಕು,Q25566499
+140,4452725,20,Bangarapet,Bangarapet taluk,ಬಂಗಾರಪೇಟೆ ತಾಲೂಕು,Q25566509
+141,4452730,20,Kolar,Kolar taluk,ಕೋಲಾರ ತಾಲೂಕು,Q25566506
+142,14934834,20,Kolar Gold Field,Kolar Gold Field taluk,ಕೋಲಾರ ಚಿನ್ನದ ಗಣಿ,Q123257367
+143,4452731,20,Maluru,Maluru taluk,ಮಾಲೂರು ತಾಲೂಕು,Q25566511
+144,4452732,20,Mulubagilu,Mulubagilu taluk,ಮುಳುಬಾಗಿಲು ತಾಲೂಕು,Q25566515
+145,4452734,20,Srinivasapura,Srinivasapura taluku,ಶ್ರೀನಿವಾಸಪುರ ತಾಲೂಕು,Q25566516
+146,4128001,21,Gangavati,Gangavati taluku,ಗಂಗಾವತಿ ತಾಲೂಕು,Q26794714
+147,14932688,21,Kanakagiri,Kanakagiri taluku,ಕನಕಗಿರಿ ತಾಲೂಕು,Q123257422
+148,14932689,21,Karatagi,Karatagi taluku,ಕರಟಗಿ ತಾಲೂಕು,Q123257416
+149,4128002,21,Koppala,Koppala taluku,ಕೊಪ್ಪಳ ತಾಲೂಕು,Q25566540
+150,14932687,21,Kukunoor,Kukunoor taluku,ಯಲಬುರ್ಗಾ ತಾಲೂಕು,Q123257435
+151,4128003,21,Kushtagi,Kushtagi taluk,ಕುಷ್ಟಗಿ ತಾಲೂಕು,Q25566543
+152,4128004,21,Yelaburga,Yelaburga taluku,ಯಲಬುರ್ಗಾ ತಾಲೂಕು,Q13160784
+153,4481906,22,Krishnarajapete,Krishnarajapete taluk,ಕೃಷ್ಣರಾಜಪೇಟೆ ತಾಲೂಕು,Q25566575
+154,4481907,22,Madduru,Madduru taluk,ಮದ್ದೂರು ತಾಲೂಕು,Q25566563
+155,4481909,22,Malavalli,Malavalli taluk,ಮಳವಳ್ಳಿ ತಾಲೂಕು,Q25566572
+156,4481910,22,Mandya,Mandya taluk,ಮಂಡ್ಯ ತಾಲೂಕು,Q25566559
+157,4481911,22,Nagamangala,Nagamangala taluk,ನಾಗಮಂಗಲ ತಾಲೂಕು,Q25566576
+158,4481912,22,Pandavapura,Pandavapura taluk,ಪಾಂಡವಪುರ ತಾಲೂಕು,Q25566580
+159,4481913,22,Srirangapattana,Srirangapattana taluk,ಶ್ರೀರಂಗಪಟ್ಟಣ ತಾಲೂಕು,Q25566571
+160,4489560,23,Heggadadevanakote,Heggadadevanakote taluk,ಹೆಗ್ಗಡದೇವನಕೋಟೆ ತಾಲೂಕು,Q25566596
+161,4489561,23,Hunasuru,Hunasuru taluk,ಹುಣಸೂರು ತಾಲೂಕು,Q25566587
+162,4489563,23,Krishnarajanagara,Krishnarajanagara taluk,ಕೃಷ್ಣರಾಜನಗರ ತಾಲೂಕು,Q25566590
+163,4489564,23,Mysuru,Mysuru taluk,ಮೈಸೂರು ತಾಲೂಕು,Q25566589
+164,4489565,23,Nanjanagudu,Nanjanagudu taluk,ನಂಜನಗೂಡು ತಾಲೂಕು,Q25566592
+165,4489566,23,Piriyapattana,Piriyapattana taluk,ಪಿರಿಯಾಪಟ್ಟಣ ತಾಲೂಕು,Q25566607
+166,14935970,23,Saligrama,Saligrama taluku,ಸಾಲಿಗ್ರಾಮ ತಾಲೂಕು,Q123257440
+167,14934809,23,Saraguru,Saraguru taluk,ಸರಗೂರು ತಾಲೂಕು,Q123257390
+168,4489567,23,Tirumakudalu Narasipura,Tirumakudalu Narasipura taluk,ತಿರುಮಕೂಡಲು ನರಸೀಪುರ ತಾಲೂಕು,Q25566610
+169,6532860,24,Devadurga,Devadurga taluk,ದೇವದುರ್ಗ ತಾಲೂಕು,Q2558263
+170,3724945,24,Lingasuguru,Lingasuguru taluku,ಲಿಂಗಸುಗೂರು ತಾಲೂಕು,Q25566622
+171,3724946,24,Manvi,Manvi taluku,ಮಾನ್ವಿ ತಾಲೂಕು,Q25566617
+172,14931880,24,Maski,Maski taluku,ಮಸ್ಕಿ ತಾಲೂಕು,Q123257381
+173,3724947,24,Rayachuru,Rayachuru taluku,ರಾಯಚೂರು ತಾಲೂಕು,Q25566615
+174,3724948,24,Sindhanuru,Sindhanuru taluku,ಸಿಂಧನೂರು ತಾಲೂಕು,Q25566618
+175,14931879,24,Siravara,Siravara taluku,ಸಿರವಾರ ತಾಲೂಕು,Q123257394
+176,4219657,25,Bhadravati,Bhadravati taluk,ಭದ್ರಾವತಿ ತಾಲ್ಲೂಕು,Q123257414
+177,4219658,25,Hosanagara,Hosanagara taluk,ಹೊಸನಗರ ತಾಲೂಕು,Q123257368
+178,4219659,25,Sagara,Sagara taluk,ಸಾಗರ ತಾಲೂಕು,Q25566646
+179,4219660,25,Shikaripura,Shikaripura taluk,ಶಿಕಾರಿಪುರ ತಾಲೂಕು,Q25566655
+180,4219661,25,Shivamogga,Shivamogga taluk,ಶಿವಮೊಗ್ಗ ತಾಲ್ಲೂಕು,Q123257379
+181,4219662,25,Soraba,Soraba taluk,ಸೊರಬ ತಾಲೂಕು,Q25566659
+182,4219663,25,Tirthahalli,Tirthahalli taluk,ತೀರ್ಥಹಳ್ಳಿ ತಾಲ್ಲೂಕು,Q25566662
+183,4451596,26,Chikkanayakanahalli,Chikkanayakanahalli taluk,ಚಿಕ್ಕನಾಯಕನಹಳ್ಳಿ ತಾಲೂಕು,Q25566660
+184,4451597,26,Gubbi,Gubbi taluk,ಗುಬ್ಬಿ ತಾಲೂಕು,Q25566675
+185,4451598,26,Koratagere,Koratagere taluku,ಕೊರಟಗೆರೆ ತಾಲೂಕು,Q25566680
+186,4451599,26,Kunigal,Kunigal taluk,ಕುಣಿಗಲ್ ತಾಲೂಕು,Q25566665
+187,4451600,26,Madhugiri,Madhugiri taluk,ಮಧುಗಿರಿ ತಾಲೂಕು,Q25566673
+188,4210096,26,Pavagada,Pavagada taluk,ಪಾವಗಡ ತಾಲೂಕು,Q25566688
+189,4451601,26,Sira,Sira taluk,ಸಿರಾ ತಾಲೂಕು,Q7529883
+190,4451602,26,Tipaturu,Tipaturu taluk,ತಿಪಟೂರು ತಾಲೂಕು,Q25566678
+191,4451603,26,Tumkur,Tumkur taluk,ತುಮಕೂರು ತಾಲೂಕು,Q25566645
+192,4451604,26,Turuvekere,Turuvekere taluk,ತುರುವೇಕೆರೆ ತಾಲೂಕು,Q25566690
+193,14934531,27,Bainduru,Bainduru taluku,ಬೈಂದೂರು ತಾಲೂಕು,Q123257446
+194,14934530,27,Brahmavara,Brahmavara taluku,ಬ್ರಹ್ಮವರ ತಾಲೂಕು,Q123257375
+195,14934528,27,Hebri,Hebri taluku,ಹೆಬ್ರಿ ತಾಲೂಕು,Q123257407
+196,14934529,27,Kapu,Kapu taluku,ಕಾಪು ತಾಲೂಕು,Q123257447
+197,4236157,27,Karkala,Karkala taluk,ಕಾರ್ಕಳ ತಾಲೂಕು,Q6371258
+198,4236159,27,Kundapura,Kundapura,ಕುಂದಾಪುರ ತಾಲೂಕು,Q6444294
+199,4236158,27,Udupi,Udupi taluku,ಉಡುಪಿ ತಾಲೂಕು,Q7877358
+200,4176383,28,Ankola,Ankola taluk,ಅಂಕೋಲ ತಾಲೂಕು,Q20089437
+201,4176384,28,Bhatkal,Bhatkal taluk,ಭಟ್ಕಳ ತಾಲೂಕು ಆಸ್ಪತ್ರೆ,Q25566713
+202,14934161,28,Dandeli,Dandeli taluku,ದಾಂಡೇಲಿ ತಾಲೂಕು,Q123257377
+203,4176385,28,Haliyala,Haliyala taluku,ಹಳಿಯಾಳ ತಾಲೂಕು,Q25566725
+204,4176386,28,Honnavar,Honnavar taluku,ಹೊನ್ನಾವರ ತಾಲೂಕು,Q16892390
+205,4176388,28,Karwar,Karwar taluk,ಕಾರವಾರ ತಾಲೂಕು,Q123257382
+206,4176389,28,Kumata,Kumata taluk,ಕುಮಟಾ ತಾಲೂಕು,Q25566724
+207,4176390,28,Mundagoda,Mundagoda taluk,ಮುಂಡಗೋಡ ತಾಲೂಕು,Q25566730
+208,4176391,28,Shirasi,Shirasi Taluk,ಶಿರಸಿ ತಾಲೂಕು,Q116898151
+209,4176392,28,Siddapura,Siddapura taluk,ಸಿದ್ದಾಪುರ ತಾಲೂಕು,Q2571834
+210,4176387,28,Supa,Supa taluk,ಜೋಯಿಡ ತಾಲೂಕು,Q26794674
+211,4176393,28,Yallapura,Yallapura taluk,ಯಲ್ಲಾಪುರ ತಾಲೂಕು,Q119789557
+212,4089764,29,Hagari Bommanahalli,Hagari Bommanahalli taluk,ಹಗರಿಬೊಮ್ಮನಹಳ್ಳಿ ತಾಲೂಕು,Q26794745
+213,4210088,29,Harapanahalli,Harapanahalli taluku,ಹರಪನಹಳ್ಳಿ ತಾಲೂಕು,Q25566354
+214,4089765,29,Hosapete,Hosapete taluk,ಹೊಸಪೇಟೆ ತಾಲೂಕು,Q123257454
+215,4089766,29,Huvina Hadagali,Huvina Hadagali taluk,ಹೂವಿನಹಡಗಲಿ ತಾಲೂಕು,Q25566174
+216,14933083,29,Kotturu,Kotturu taluku,ಕೊಟ್ಟೂರು,Q123257364
+217,4089767,29,Kudligi,Kudligi taluku,ಕೂಡ್ಲಿಗಿ ತಾಲೂಕು,Q123257380
+218,14931289,30,Alamela,Alamela taluku,ಆಲಮೇಲ ತಾಲೂಕು,Q123257385
+219,14931344,30,Babaleshwara,Babaleshwara taluk,ಬಬಲೇಶ್ವರ ತಾಲೂಕು,Q123257400
+220,3695799,30,Basavana Bagevadi,Basavana Bagevadi Taluku,ಬಸವನ ಬಾಗೇವಾಡಿ ತಾಲೂಕು,Q13160146
+221,3695800,30,Bijapur,Bijapur Taluk,ವಿಜಯಪುರ ತಾಲುಕು,Q17049850
+222,14931576,30,Chadachana,Chadachana taluku,ಚಡಚಣ ತಾಲೂಕು,Q123257405
+223,14931321,30,Devara Hipparagi,Devara Hipparagi taluku,ಸಿಂದಗಿ ತಾಲೂಕು,Q123257408
+224,3688746,30,Indi,Indi taluku,ಇಂಡಿ ತಾಲೂಕು,Q15716524
+225,14931575,30,Kolahara,Kolahara Taluku,ಕೋಲ್ಹಾರ,Q123257369
+226,3695801,30,Muddebihala,Muddebihala taluku,ಮುದ್ದೇಬಿಹಾಳ ತಾಲೂಕು,Q13160708
+227,14931574,30,Nidagundi,Nidagundi Taluku,ನಿಡಗುಂದಿ ತಾಲೂಕು,Q123257441
+228,3694127,30,Sindagi,Sindagi taluku,ಸಿಂದಗಿ ತಾಲೂಕು,Q123257419
+229,14931320,30,Talakoti,Talakoti Taluku,ತಾಳಿಕೋಟೆ ತಾಲೂಕು,Q123257388
+230,14931345,30,Tikota,Tikota taluka,ತಿಕೋಟಾ ತಾಲೂಕು,Q123257359
+231,14931746,31,Gurumitkal,Gurumitkal taluku,ಗುರುಮಠಕಲ್ ತಾಲೂಕು,Q123257455
+232,14931744,31,Hunasagi,Hunasagi taluka,ಹುಣಸಗಿ ತಾಲೂಕು,Q123257374
+233,3671463,31,Shahapura,Shahapura taluku,ಶಹಾಪುರ ತಾಲೂಕು,Q10774274
+234,3671464,31,Shorapur,Shorapur,ಸುರಪುರ ತಾಲೂಕು,Q25566439
+235,14931745,31,Wadagera,Wadagera taluku,ವಡಗೇರಾ ತಾಲೂಕು,Q123257398
+236,3671465,31,Yadagiri,Yadagiri taluku,ಯಾದಗಿರಿ ತಾಲೂಕು,Q25566427

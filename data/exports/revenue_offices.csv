@@ -1,0 +1,51 @@
+﻿osm_type,osm_id,name,kind,lat,lng,district_id
+node,1471781921,Nelamangala Taluk Office,Tahsildar / Taluk office,13.0985235,77.3921952,4
+way,250770414,Taluk Office,Tahsildar / Taluk office,13.24261345,77.7093186622366,4
+way,1061630185,Doddaballapur Taluk Office,Tahsildar / Taluk office,13.29669805,77.53785851157082,4
+node,1474270541,Jayanagar Sub-Registrar's Office,Sub-Registrar,12.9294364,77.5864921,6
+node,1979053384,Vijayanagar Sub registrar office,Sub-Registrar,12.9734094,77.5416538,6
+node,4456532689,"Sub Registrar Office, JP Nagar",Sub-Registrar,12.883542,77.5662616,6
+node,4570348196,BBMP Revenue office,Revenue office,12.9984828,77.6205922,6
+node,4919117221,Sub-Registrar Office,Sub-Registrar,12.9948621,77.6152822,6
+node,5469373785,Sub Registrar Office Indiranagar,Sub-Registrar,12.9621436,77.6372916,6
+node,5998273510,Sub-Registrar Office,Sub-Registrar,12.7150857,77.6997925,6
+node,9967147517,Sub Registrar Office,Sub-Registrar,13.0057802,77.5485351,6
+node,11966344598,Office of the Revenue Officer,Revenue office,12.9568689,77.7368752,6
+node,12386430527,Srirampura Sub Registrar Office,Sub-Registrar,12.978728,77.5408971,6
+relation,1873643,Krishnarajapuram Taluk Office,Tahsildar / Taluk office,13.0047482,77.69204721331948,6
+relation,8861173,Taluk Office,Tahsildar / Taluk office,12.9712543,77.58433684802661,6
+way,1233840394,Yelahanka Taluk Office,Tahsildar / Taluk office,13.09773265,77.59298014758838,6
+way,1293435667,Bengaluru North Taluk Office,Tahsildar / Taluk office,13.0063608,77.5496324972086,6
+way,1304376974,Nadakacheri,Nada Kacheri,13.09169135,77.55658239901291,6
+node,13337441639,Tahsildar and Taluk Magistrate Office Bidar,Tahsildar / Taluk office,17.9134966,77.5190714,7
+way,1351250458,Taluk Office,Tahsildar / Taluk office,11.80853545,76.6875301251029,8
+way,726130717,Taluk Office,Tahsildar / Taluk office,13.43625325,77.72956923476008,9
+way,148075227,Taluk Office,Tahsildar / Taluk office,13.4279227,75.25656426165114,10
+way,548700624,Taluk Office,Tahsildar / Taluk office,13.4234856,75.25458120183656,10
+node,2618323409,Taluk Office,Tahsildar / Taluk office,14.0423297,76.1852405,11
+node,1813679374,Bantwal Taluk Office,Tahsildar / Taluk office,12.8811082,75.0306376,12
+way,418574617,Sub Registrar Office,Sub-Registrar,14.4718354,75.89906157822179,13
+node,9274807119,Revenue Office,Revenue office,15.3376229,75.4349311,14
+way,158862012,Kundgol Taluk Office,Tahsildar / Taluk office,15.25876465,75.24803680376527,14
+way,366949423,Taluk Office,Tahsildar / Taluk office,13.3275765,76.24582097798532,16
+node,11876243172,Tahsildar Office,Tahsildar / Taluk office,17.3378963,76.8378054,18
+node,2463061266,Special Tahsildar Office,Tahsildar / Taluk office,12.9548455,78.2746633,20
+relation,3372965,Maluru Taluk Office,Tahsildar / Taluk office,13.00215865,77.93834941193502,20
+way,108297401,Sub Registrar office,Sub-Registrar,15.35115935,76.15825324607837,21
+node,4629194986,Taluk office,Tahsildar / Taluk office,12.31246,76.66137,23
+way,1288052129,Sub-Registrar Mysuru South Office,Sub-Registrar,12.2890765,76.6176235930406,23
+node,12292278306,"Tehsildar's Office, Manvi",Tahsildar / Taluk office,15.9935536,77.0479777,24
+node,12311808577,Sub Registrar Office,Sub-Registrar,15.9912495,77.0557389,24
+way,342720767,Tahsildar Office,Tahsildar / Taluk office,16.15447985,76.52163557236204,24
+way,342720768,Sub-registrar office,Sub-Registrar,16.1542377,76.52168683884493,24
+node,1897673369,Taluk Office Car Parking,Tahsildar / Taluk office,13.6904519,75.244477,25
+node,7995032495,Sub Registrar Office,Sub-Registrar,13.9509915,75.5595053,25
+node,1465638982,Taluk Office,Tahsildar / Taluk office,13.2608329,76.4613852,26
+node,13697626828,Taluk Office,Tahsildar / Taluk office,14.1004068,77.28384,26
+way,168550809,Taluk Office,Tahsildar / Taluk office,13.3145283,76.94042730419093,26
+node,2473698429,Taluk Office,Tahsildar / Taluk office,13.6366923,74.6892248,27
+node,12419519592,Vandse Revenue Office,Revenue office,13.7000618,74.757027,27
+way,133253402,"Taluk Office, Udupi",Tahsildar / Taluk office,13.33230475,74.74795469497678,27
+way,1566750969,Taluk Office,Tahsildar / Taluk office,13.2259458,74.98116551458332,27
+way,1566750973,Old Taluk Office,Tahsildar / Taluk office,13.2263089,74.97976249467993,27
+way,330754810,Tehsildar's Office,Tahsildar / Taluk office,16.91101755,76.23053571180233,30

@@ -84,13 +84,12 @@ SafeDeed/
       ├─ records.js         demo record store: 27 plots as structured RTC / deed / EC / survey data + court index
       ├─ checks.js          the verification engine (5 checks + computed verdict)
       ├─ data.js            landowner issue sets, impact, dashboard list
-      ├─ charts.js          hand-rolled SVG bar / range / donut charts
       ├─ report.js          plot resolution + Land Health Report renderer
       ├─ ui.js              shared banner / nav / footer, mobile menu, accordions
       ├─ checkaplot.js      "Check a Plot" page controller
       ├─ landowners.js      Record Health Check (runs checks.js from the owner's side)
       ├─ dashboard.js       "My Verifications" + inline report view
-      └─ impact.js          About-page impact charts
+      └─ story.js           scroll-driven homepage scenes
 ```
 
 Shared header/footer are injected by `ui.js` into `data-partial` placeholders, so nav stays in

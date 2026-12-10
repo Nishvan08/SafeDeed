@@ -97,7 +97,7 @@
           </div>
         </div>
         <div class="site-footer__legal">
-          <span>&copy; ${year} SafeDeed (prototype) · Student venture, KRITI, BITS Pilani SVC</span>
+          <span>&copy; ${year} SafeDeed (prototype) · BITS Pilani, Dubai · Social Venture Creation (BITS F332)</span>
           <span>Not legal advice. SafeDeed coordinates verification; it does not replace a lawyer.</span>
         </div>
       </div>
@@ -174,7 +174,7 @@
   ].join(",");
   function setupReveal() {
     const nodes = [...document.querySelectorAll(REVEAL)].filter(
-      (n) => !n.closest(".hero, #result, #processing, #verif-report, .report, .page-hero h1")
+      (n) => !n.closest(".hero, .story, #result, #processing, #verif-report, .report, .page-hero h1")
     );
     if (reduce || !("IntersectionObserver" in window)) return;
     const counts = new Map();
@@ -243,7 +243,7 @@
 
     // first section after the nav becomes a page hero (inner pages)
     const first = document.querySelector('[data-partial="nav"] + section');
-    if (first && !first.classList.contains("hero")) {
+    if (first && !first.classList.contains("hero") && !first.classList.contains("story")) {
       first.classList.add("page-hero");
       addTopo(first, location.pathname.length * 97 + 13);
     }

@@ -13,32 +13,6 @@
 
   const PLOTS = (global.SAFEDEED_RECORDS || {}).PLOTS || [];   // structured records live in records.js
 
-  /* ---- impact metrics (illustrative — Karnataka pilot) ----------- */
-  const IMPACT = {
-    headline: [
-      { value: "1,240", label: "Land Health Reports delivered in Karnataka" },
-      { value: "5,600", label: "Landowners using the toolkit" },
-      { value: "87", label: "Fraud attempts flagged before a sale closed" },
-      { value: "210", label: "Disputes avoided before they started (est.)" }
-    ],
-    issues_by_type: [
-      { label: "Mutation not done", value: 31 },
-      { label: "Boundary / 11E mismatch", value: 24 },
-      { label: "Granted-land / PTCL flag", value: 19 },
-      { label: "Charge not cancelled", value: 15 },
-      { label: "Heir not updated", value: 11 }
-    ],
-    reports_by_month: [
-      { label: "Apr", value: 62 }, { label: "May", value: 88 }, { label: "Jun", value: 121 },
-      { label: "Jul", value: 158 }, { label: "Aug", value: 214 }, { label: "Sep", value: 268 }
-    ],
-    risk_split: [
-      { label: "Low risk", value: 55 },
-      { label: "Medium risk", value: 30 },
-      { label: "High risk", value: 15 }
-    ]
-  };
-
   /* ---- dashboard: "My Verifications" ----------------------------- */
   const VERIFICATIONS = [
     { report_id: "SD-BLR-3204", plot: "Survey 32/4, Sadahalli, Bengaluru North", requested: "24 Aug 2026", status: "complete" },
@@ -49,5 +23,5 @@
     { report_id: "SD-RMN-1453", plot: "Survey 145/3, Harohalli, Bengaluru South", requested: "02 Sep 2026", status: "processing" }
   ];
 
-  global.SAFEDEED_DATA = { PLOTS, IMPACT, VERIFICATIONS };
+  global.SAFEDEED_DATA = { PLOTS, VERIFICATIONS };
 })(window);

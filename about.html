@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" />
-  <link rel="stylesheet" href="assets/css/styles.css?v=13" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=14" />
 </head>
 <body>
   <div data-partial="banner"></div>
@@ -34,7 +34,7 @@
       <span class="eyebrow">Mission</span>
       <h2 class="mt-1">Make land ownership legible and defensible for every Indian, regardless of who they know.</h2>
       <p class="lead mt-2">
-        Two-thirds of India's civil litigation is about land. Behind that number are families who lost
+        About two-thirds of civil cases in India involve land or property (DAKSH). Behind that number are families who lost
         land to a forged deed, smallholders pressured into hurried sales, and heirs who inherited a
         court case instead of a field. The records exist — they're just fragmented, inconsistent, and
         impossible for an ordinary person to read. SafeDeed does the reading, in a standard format, and
@@ -42,8 +42,8 @@
       </p>
       <p class="lead mt-2">
         We're starting in <strong>Karnataka</strong> — where Bhoomi and Kaveri make the core records
-        reachable and the peri-urban Bengaluru belt has the country's densest concentration of
-        conversion fraud and PTCL disputes. One state, done properly, then the next.
+        reachable, and where conversion fraud and granted-land (PTCL) disputes are common around
+        Bengaluru. One state, done properly, then the next.
       </p>
       <blockquote class="quote mt-3">
         &ldquo;Trust isn't prompted — it's architected.&rdquo;
@@ -51,32 +51,31 @@
     </div>
   </section>
 
-  <!-- impact dashboard -->
+  <!-- impact targets -->
   <section class="section section--sand" id="impact">
     <div class="container">
-      <div class="center"><span class="eyebrow">Impact dashboard</span><h2 class="mt-1">Where SafeDeed has made a difference</h2></div>
-      <p class="divider-note center mt-2" style="display:inline-block;margin-inline:auto">Illustrative example data — this is a prototype, not live operational metrics.</p>
-
-      <div class="grid cols-4 mt-4" id="impact-headline"></div>
-
-      <div class="grid cols-2 mt-4">
-        <div class="card card--pad-lg">
-          <h3 class="mb-2">Most common problems found in rural records</h3>
-          <div id="impact-issues"></div>
-        </div>
-        <div class="card card--pad-lg">
-          <h3 class="mb-2">Land Health Reports delivered per month</h3>
-          <div id="impact-months"></div>
-        </div>
-        <div class="card card--pad-lg">
-          <h3 class="mb-2">Verdict split across all reports</h3>
-          <div id="impact-split"></div>
-          <div class="chart-legend" id="impact-split-legend"></div>
-        </div>
-        <div class="card card--pad-lg" style="display:flex;flex-direction:column;justify-content:center">
-          <h3 class="mb-2">What that adds up to</h3>
-          <p>Roughly <strong>1 in 7</strong> plots we check in Karnataka comes back High Risk — most often an undone mutation, a granted-land / PTCL flag, or land sold as sites that was never DC-converted. For landowners using the toolkit, the average record carries <strong>3.4 issues</strong> that would otherwise have stalled a sale or invited a dispute.</p>
-        </div>
+      <div class="center"><span class="eyebrow">Social impact</span><h2 class="mt-1">What we will measure</h2>
+        <p class="lead center mt-1">Our impact goal is simple: fewer families lose land because of bad records. These are the indicators we track. Year 1 sets the real baseline.</p></div>
+      <p class="divider-note center mt-2" style="display:inline-block;margin-inline:auto">Planning targets, not results. SafeDeed has not run its pilot yet.</p>
+      <div class="data-scroll mt-3">
+        <table class="verif-table">
+          <thead><tr><th>Level</th><th>Indicator</th><th class="num">Year 1</th><th class="num">Year 3</th><th>How we measure it</th></tr></thead>
+          <tbody>
+            <tr><td>Output</td><td>Land Health Reports delivered</td><td class="num">360</td><td class="num">3,600</td><td>Platform records</td></tr>
+            <tr><td>Output</td><td>Record Health Checks for landowners</td><td class="num">500</td><td class="num">8,000</td><td>Platform records</td></tr>
+            <tr><td>Outcome</td><td>Buyers who renegotiated, fixed or walked away after a flagged report</td><td class="num">Baseline</td><td class="num">60%</td><td>Follow-up call at 30 days</td></tr>
+            <tr><td>Outcome</td><td>Owners who fixed a record problem within 6 months</td><td class="num">30%</td><td class="num">50%</td><td>Follow-up, checked on Bhoomi</td></tr>
+            <tr><td>Outcome</td><td>Heirs helped to complete mutation</td><td class="num">100</td><td class="num">2,000</td><td>Mutation status on Bhoomi</td></tr>
+            <tr><td>Impact</td><td>Verified buyers facing a title dispute within 2 years</td><td class="num">Baseline</td><td class="num">&lt; 2%</td><td>Yearly follow-up survey</td></tr>
+            <tr><td>Equity</td><td>Owner checks going to holdings under 2 acres</td><td class="num">70%</td><td class="num">70%</td><td>Land area on the RTC</td></tr>
+            <tr><td>Equity</td><td>Women owners or co-owners among owner checks</td><td class="num">25%</td><td class="num">35%</td><td>Owner names on the RTC</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid cols-3 mt-3">
+        <div class="card"><h3>Baseline first</h3><p>Year 1 records how often reports find problems in the pilot taluk before we claim any reduction.</p></div>
+        <div class="card"><h3>Checked on records</h3><p>Where possible, outcomes are confirmed on Bhoomi (for example, that a mutation went through), not just by asking people.</p></div>
+        <div class="card"><h3>Fair comparison</h3><p>We compare verified and unverified buyers in the same taluk, instead of claiming every improvement as ours.</p></div>
       </div>
     </div>
   </section>
@@ -85,13 +84,11 @@
   <section class="section" id="team">
     <div class="container">
       <div class="center"><span class="eyebrow">Team</span><h2 class="mt-1">Who's building this</h2>
-        <p class="divider-note center mt-2" style="display:inline-block;margin-inline:auto">Placeholder bios — replace with your team's real details.</p>
+        <p class="lead center mt-1">A student venture from BITS Pilani, Dubai, built in Social Venture Creation (BITS F332).</p>
       </div>
-      <div class="grid cols-4 mt-4">
-        <div class="card bio"><div class="bio__avatar">N</div><h4>Nish</h4><div class="bio__role">Founder · Product &amp; Engineering</div><p>Builds deterministic backends with a narrative UI on top. Prior: TCS OPS Command Center.</p></div>
-        <div class="card bio"><div class="bio__avatar">A</div><h4>Team member</h4><div class="bio__role">Legal research &amp; state rules</div><p>Maps the state-by-state land laws that drive the legal-eligibility check.</p></div>
-        <div class="card bio"><div class="bio__avatar">B</div><h4>Team member</h4><div class="bio__role">Field operations</div><p>Recruits and rotates the local boundary-verification agents; runs the re-check sampling.</p></div>
-        <div class="card bio"><div class="bio__avatar">C</div><h4>Team member</h4><div class="bio__role">Design &amp; outreach</div><p>Owns how the report reads to a first-time buyer and a rural seller alike.</p></div>
+      <div class="grid cols-2 mt-4" style="max-width:760px;margin-inline:auto">
+        <div class="card bio"><div class="bio__avatar">N</div><h4>Nishvan Anbumani</h4><div class="bio__role">Co-founder</div></div>
+        <div class="card bio"><div class="bio__avatar">D</div><h4>Devashish Sundaram</h4><div class="bio__role">Co-founder</div></div>
       </div>
     </div>
   </section>
@@ -113,20 +110,7 @@
 
   <footer data-partial="footer"></footer>
 
-  <script src="assets/js/icons.js?v=13"></script>
-  <script src="assets/js/data.js?v=13"></script>
-  <script src="assets/js/charts.js?v=13"></script>
-  <script src="assets/js/ui.js?v=13"></script>
-  <script src="assets/js/impact.js?v=13"></script>
-  <script>
-    // headline stat tiles
-    (function () {
-      var d = (window.SAFEDEED_DATA || {}).IMPACT;
-      var el = document.getElementById("impact-headline");
-      if (d && el) el.innerHTML = d.headline.map(function (s) {
-        return '<div class="stat card"><div class="stat__num">' + s.value + '</div><div class="stat__label">' + s.label + '</div></div>';
-      }).join("");
-    })();
-  </script>
+  <script src="assets/js/icons.js?v=14"></script>
+  <script src="assets/js/ui.js?v=14"></script>
 </body>
 </html>

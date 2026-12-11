@@ -352,13 +352,293 @@
       ],
       ec: [],
       survey: { record_extent: 3.4, sketch_extent: 3.4, has_11e: true, encroach_acres: 0 }
+    },
+    /* ---------------- added: 23 more plots across Karnataka ---------------- */
+    // LOW
+    {
+      id: "SD-MYS-1708", slug: "mysuru-muda-site", survey_number: "17 (Site 8)", district: "Mysuru", taluk: "Mysuru",
+      village: "Bogadi", size_acres: 0.07, land_use: "Residential site", seller: "R. Lakshmi", intent: "residential",
+      rtc: { holders: ["R. Lakshmi"], class: "site", extent_acres: 0.07, khata: "A" },
+      conversion: { year: 2009, status: "valid" },
+      layout: { approved: true, authority: "MUDA" },
+      chain: [
+        { owner: "Bogadi layout developer", from: 2009, to: 2014, instrument: "layout_release", registered: true, mutated: true, doc: "MYS-1-01844-2009" },
+        { owner: "R. Lakshmi", from: 2014, to: null, instrument: "sale", registered: true, mutated: true, doc: "MYS-1-06207-2014" }
+      ],
+      ec: [],
+      survey: { record_extent: 0.07, sketch_extent: 0.07, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-HSN-2210", slug: "hassan-clean-gift", survey_number: "22/10", district: "Hassan", taluk: "Hasana",
+      village: "Shantigrama", size_acres: 2.8, land_use: "Agricultural", seller: "Puttaswamy K.", intent: "agricultural",
+      rtc: { holders: ["Puttaswamy K."], class: "agricultural", extent_acres: 2.8 },
+      chain: [
+        { owner: "Kalegowda", from: 1971, to: 2008, instrument: "sale", registered: true, mutated: true, doc: "HSN-1-00163-1971" },
+        { owner: "Puttaswamy K.", from: 2008, to: null, instrument: "gift", registered: true, mutated: true, doc: "HSN-1-02941-2008" }
+      ],
+      ec: [],
+      survey: { record_extent: 2.8, sketch_extent: 2.8, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-MNG-0415", slug: "bantwal-converted", survey_number: "41/5", district: "Dakshina Kannada", taluk: "Bantwal",
+      village: "Bantwal", size_acres: 0.4, land_use: "Converted — residential", seller: "Prakash Shetty", intent: "residential",
+      rtc: { holders: ["Prakash Shetty"], class: "converted", extent_acres: 0.4, khata: "A" },
+      conversion: { year: 2017, status: "valid" },
+      chain: [
+        { owner: "Mohan Bhandary", from: 1994, to: 2016, instrument: "sale", registered: true, mutated: true, doc: "BNT-1-00521-1994" },
+        { owner: "Prakash Shetty", from: 2016, to: null, instrument: "sale", registered: true, mutated: true, doc: "BNT-1-03308-2016" }
+      ],
+      ec: [],
+      survey: { record_extent: 0.4, sketch_extent: 0.4, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-BGM-0921", slug: "belagavi-clean-agri", survey_number: "92/1", district: "Belagavi", taluk: "Belagavi",
+      village: "Kakati", size_acres: 3.5, land_use: "Agricultural", seller: "Shivaji Patil", intent: "agricultural",
+      rtc: { holders: ["Shivaji Patil"], class: "agricultural", extent_acres: 3.5 },
+      chain: [
+        { owner: "Yallappa Desai", from: 1983, to: 2011, instrument: "sale", registered: true, mutated: true, doc: "BGM-1-00932-1983" },
+        { owner: "Shivaji Patil", from: 2011, to: null, instrument: "sale", registered: true, mutated: true, doc: "BGM-1-05170-2011" }
+      ],
+      ec: [],
+      survey: { record_extent: 3.5, sketch_extent: 3.5, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-TMK-3306", slug: "kunigal-partition", survey_number: "33/6", district: "Tumakuru", taluk: "Kunigal",
+      village: "Kunigal", size_acres: 1.6, land_use: "Agricultural", seller: "Nagaraju H.", intent: "agricultural",
+      rtc: { holders: ["Nagaraju H."], class: "agricultural", extent_acres: 1.6 },
+      chain: [
+        { owner: "Hanumanthaiah", from: 1977, to: 2019, instrument: "sale", registered: true, mutated: true, doc: "KNG-1-00405-1977" },
+        { owner: "Three children of Hanumanthaiah (heirs)", from: 2019, to: 2020, instrument: "inheritance", mutated: true, mutation_year: 2019 },
+        { owner: "Nagaraju H.", from: 2020, to: null, instrument: "partition", registered: true, mutated: true, doc: "KNG-1-02166-2020" }
+      ],
+      ec: [],
+      survey: { record_extent: 1.6, sketch_extent: 1.6, has_11e: true, encroach_acres: 0 }
+    },
+
+    // MEDIUM
+    {
+      id: "SD-MND-0712", slug: "maddur-extent-mismatch", survey_number: "71/2", district: "Mandya", taluk: "Madduru",
+      village: "Maddur", size_acres: 2.0, land_use: "Agricultural", seller: "Shivanna M.", intent: "agricultural",
+      rtc: { holders: ["Shivanna M."], class: "agricultural", extent_acres: 2.0 },
+      chain: [
+        { owner: "Madegowda", from: 1980, to: 2006, instrument: "sale", registered: true, mutated: true, doc: "MDR-1-00284-1980" },
+        { owner: "Shivanna M.", from: 2006, to: null, instrument: "sale", registered: true, mutated: true, doc: "MDR-1-01977-2006" }
+      ],
+      ec: [],
+      survey: { record_extent: 2.0, sketch_extent: 1.82, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-CTA-1140", slug: "hiriyur-ownership-gap", survey_number: "114", district: "Chitradurga", taluk: "Hiriyuru",
+      village: "Hiriyur", size_acres: 4.2, land_use: "Agricultural", seller: "Thippeswamy", intent: "agricultural",
+      rtc: { holders: ["Thippeswamy"], class: "agricultural", extent_acres: 4.2 },
+      chain: [
+        { owner: "Obalappa", from: 1971, to: 1990, instrument: "sale", registered: true, mutated: true, doc: "HRR-1-00117-1971" },
+        { owner: "Ramappa", from: 1994, to: 2010, instrument: "sale", registered: true, mutated: true, doc: "HRR-1-00653-1994" },
+        { owner: "Thippeswamy", from: 2010, to: null, instrument: "sale", registered: true, mutated: true, doc: "HRR-1-02281-2010" }
+      ],
+      ec: [],
+      survey: { record_extent: 4.2, sketch_extent: 4.2, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-DVG-0509", slug: "harihara-heirs-charge", survey_number: "50/9", district: "Davanagere", taluk: "Harihara",
+      village: "Harihara", size_acres: 2.4, land_use: "Agricultural", seller: "Geetha B.", intent: "agricultural",
+      rtc: { holders: ["Geetha B."], class: "agricultural", extent_acres: 2.4 },
+      chain: [
+        { owner: "Basappa", from: 1985, to: 2012, instrument: "sale", registered: true, mutated: true, doc: "HRH-1-00749-1985" },
+        { owner: "Two daughters of Basappa (heirs)", from: 2012, to: 2017, instrument: "inheritance", mutated: true, mutation_year: 2016 },
+        { owner: "Geetha B.", from: 2017, to: null, instrument: "release", registered: true, mutated: true, doc: "HRH-1-04412-2017" }
+      ],
+      ec: [
+        { kind: "charge", desc: "Charge in favour of a cooperative society", holder: "Harihara PACS", year: 2010, state: "cleared_pending" }
+      ],
+      survey: { record_extent: 2.4, sketch_extent: 2.4, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-CKB-2214", slug: "gauribidanur-possession", survey_number: "221/4", district: "Chikkaballapura", taluk: "Gauribidanuru",
+      village: "Gauribidanuru", size_acres: 1.9, land_use: "Agricultural", seller: "Venkatesh Reddy", intent: "agricultural",
+      rtc: { holders: ["Venkatesh Reddy"], class: "agricultural", extent_acres: 1.9 },
+      chain: [
+        { owner: "Chinnappa Reddy", from: 1979, to: 2015, instrument: "sale", registered: true, mutated: true, doc: "GBN-1-00610-1979" },
+        { owner: "Venkatesh Reddy", from: 2015, to: null, instrument: "gift", registered: true, mutated: true, doc: "GBN-1-03154-2015" }
+      ],
+      ec: [],
+      survey: { record_extent: 1.9, sketch_extent: 1.9, has_11e: true, encroach_acres: 0, possession_disputed: true }
+    },
+    {
+      id: "SD-DWD-0317", slug: "kelageri-lake-buffer", survey_number: "31/7", district: "Dharwad", taluk: "Dharawada",
+      village: "Kelageri", size_acres: 1.3, land_use: "Agricultural", seller: "Mahesh Kulkarni", intent: "agricultural",
+      rtc: { holders: ["Mahesh Kulkarni"], class: "agricultural", extent_acres: 1.3 },
+      chain: [
+        { owner: "Ningappa Hosamani", from: 1988, to: 2013, instrument: "sale", registered: true, mutated: true, doc: "DWD-1-00877-1988" },
+        { owner: "Mahesh Kulkarni", from: 2013, to: null, instrument: "sale", registered: true, mutated: true, doc: "DWD-1-04936-2013" }
+      ],
+      ec: [],
+      survey: { record_extent: 1.3, sketch_extent: 1.3, has_11e: true, encroach_acres: 0, buffer: { type: "lake", name: "Kelageri Lake", acres: 0.12 } }
+    },
+    {
+      id: "SD-MYS-0920", slug: "hunsur-unapproved-layout", survey_number: "92 (Site 31)", district: "Mysuru", taluk: "Hunasuru",
+      village: "Hunsur", size_acres: 0.06, land_use: "Residential site", seller: "Abdul Rahim", intent: "residential",
+      rtc: { holders: ["Abdul Rahim"], class: "site", extent_acres: 0.06 },
+      conversion: { year: 2012, status: "valid" },
+      layout: { approved: false, authority: null },
+      chain: [
+        { owner: "Hunsur site developer", from: 2012, to: 2018, instrument: "layout_release", registered: true, mutated: true, doc: "HNS-1-01090-2012" },
+        { owner: "Abdul Rahim", from: 2018, to: null, instrument: "sale", registered: true, mutated: true, doc: "HNS-1-03742-2018" }
+      ],
+      ec: [],
+      survey: { record_extent: 0.06, sketch_extent: 0.06, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-UDP-1103", slug: "kundapura-conversion-missing", survey_number: "110/3", district: "Udupi", taluk: "Kundapura",
+      village: "Kundapura", size_acres: 0.8, land_use: "Advertised as converted", seller: "Coastal Homes", intent: "residential",
+      rtc: { holders: ["Coastal Homes"], class: "agricultural", extent_acres: 0.8 },
+      conversion: { year: 2021, status: "not_on_record" },
+      chain: [
+        { owner: "Ramachandra Bhat", from: 1990, to: 2020, instrument: "sale", registered: true, mutated: true, doc: "KDP-1-00744-1990" },
+        { owner: "Coastal Homes", from: 2020, to: null, instrument: "sale", registered: true, mutated: true, doc: "KDP-1-04218-2020" }
+      ],
+      ec: [],
+      survey: { record_extent: 0.8, sketch_extent: 0.8, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-SMG-0640", slug: "sagara-tenancy", survey_number: "64", district: "Shivamogga", taluk: "Sagara",
+      village: "Sagara", size_acres: 3.1, land_use: "Agricultural", seller: "Narayana Hegde", intent: "agricultural",
+      rtc: { holders: ["Narayana Hegde"], class: "agricultural", extent_acres: 3.1,
+             endorsements: [{ type: "Form 7 tenancy claim (Land Reforms Act, s.48A)", year: 1976, cleared_on_rtc: false }] },
+      chain: [
+        { owner: "Subraya Hegde", from: 1958, to: 2001, instrument: "ancestral", mutated: true },
+        { owner: "Narayana Hegde", from: 2001, to: null, instrument: "inheritance", mutated: true, mutation_year: 2001 }
+      ],
+      ec: [],
+      survey: { record_extent: 3.1, sketch_extent: 3.1, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-KWR-2100", slug: "sirsi-co-owners", survey_number: "210", district: "Uttara Kannada", taluk: "Shirasi",
+      village: "Sirsi", size_acres: 2.2, land_use: "Agricultural", seller: "Ganapati Hegde", intent: "agricultural",
+      seller_capacity: { type: "joint", consenting: 2 },
+      rtc: { holders: ["Ganapati Hegde", "Shridhar Hegde", "Savitri Hegde"], class: "agricultural", extent_acres: 2.2 },
+      chain: [
+        { owner: "Krishna Hegde", from: 1966, to: 2009, instrument: "ancestral", mutated: true },
+        { owner: "Three children of Krishna Hegde (joint)", from: 2009, to: null, instrument: "inheritance", mutated: true, mutation_year: 2009 }
+      ],
+      ec: [],
+      survey: { record_extent: 2.2, sketch_extent: 2.2, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-MNG-0927", slug: "bantwal-gpa", survey_number: "92/7", district: "Dakshina Kannada", taluk: "Bantwal",
+      village: "Bantwal", size_acres: 1.1, land_use: "Agricultural", seller: "K. Raghavendra", intent: "agricultural",
+      seller_capacity: { type: "gpa", registered: true, year: 2022 },
+      rtc: { holders: ["Lilly D'Cunha"], class: "agricultural", extent_acres: 1.1 },
+      chain: [
+        { owner: "Lilly D'Cunha", from: 1999, to: null, instrument: "sale", registered: true, mutated: true, doc: "BNT-1-01412-1999" }
+      ],
+      ec: [],
+      survey: { record_extent: 1.1, sketch_extent: 1.1, has_11e: true, encroach_acres: 0 }
+    },
+
+    // HIGH
+    {
+      id: "SD-MNG-0302", slug: "mudipu-active-charge", survey_number: "30/2", district: "Dakshina Kannada", taluk: "Ullala",
+      village: "Mudipu", size_acres: 1.5, land_use: "Agricultural", seller: "Haneef M.", intent: "agricultural",
+      rtc: { holders: ["Haneef M."], class: "agricultural", extent_acres: 1.5 },
+      chain: [
+        { owner: "Ibrahim K.", from: 1987, to: 2014, instrument: "sale", registered: true, mutated: true, doc: "ULL-1-00398-1987" },
+        { owner: "Haneef M.", from: 2014, to: null, instrument: "sale", registered: true, mutated: true, doc: "ULL-1-02854-2014" }
+      ],
+      ec: [
+        { kind: "charge", desc: "Registered charge on the plot", holder: "Third party (per Kaveri EC)", year: 2021, state: "active" }
+      ],
+      survey: { record_extent: 1.5, sketch_extent: 1.5, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-TMK-4507", slug: "kunigal-kiadb", survey_number: "45/7", district: "Tumakuru", taluk: "Kunigal",
+      village: "Kunigal", size_acres: 3.0, land_use: "Agricultural", seller: "Rangaswamy", intent: "agricultural",
+      rtc: { holders: ["Rangaswamy"], class: "agricultural", extent_acres: 3.0 },
+      notices: [{ kind: "acquisition", authority: "KIADB", act: "KIAD Act, ss.28(1) & 28(4)", stage: "final notification", year: 2024, acres: 3.0 }],
+      chain: [
+        { owner: "Rangaswamy", from: 1992, to: null, instrument: "sale", registered: true, mutated: true, doc: "KNG-1-00870-1992" }
+      ],
+      ec: [
+        { kind: "acquisition", desc: "Industrial-area acquisition — final notification issued", holder: "Karnataka Industrial Areas Development Board", year: 2024, state: "active" }
+      ],
+      survey: { record_extent: 3.0, sketch_extent: 3.0, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-RCR-0118", slug: "sindhanur-granted", survey_number: "11/8", district: "Raichur", taluk: "Sindhanuru",
+      village: "Sindhanur", size_acres: 2.5, land_use: "Granted agricultural land", seller: "Hanumanthi", intent: "agricultural",
+      rtc: { holders: ["Hanumanthi"], class: "granted", extent_acres: 2.5 },
+      grant: { year: 2018, bar_years: 15, scheme: "Darkhast grant" },
+      chain: [
+        { owner: "Hanumanthi", from: 2018, to: null, instrument: "grant", mutated: true }
+      ],
+      ec: [],
+      survey: { record_extent: 2.5, sketch_extent: 2.5, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-VJP-0263", slug: "indi-unregistered-link", survey_number: "26/3", district: "Vijayapura", taluk: "Indi",
+      village: "Indi", size_acres: 5.0, land_use: "Agricultural", seller: "Siddaram Biradar", intent: "agricultural",
+      rtc: { holders: ["Siddaram Biradar"], class: "agricultural", extent_acres: 5.0 },
+      chain: [
+        { owner: "Mallappa Teli", from: 1980, to: 2002, instrument: "sale", registered: true, mutated: true, doc: "IND-1-00191-1980" },
+        { owner: "Basavaraj Teli", from: 2002, to: 2012, instrument: "unregistered", registered: false, mutated: false },
+        { owner: "Siddaram Biradar", from: 2012, to: null, instrument: "sale", registered: true, mutated: true, doc: "IND-1-02605-2012" }
+      ],
+      ec: [],
+      survey: { record_extent: 5.0, sketch_extent: 5.0, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-KLB-0705", slug: "alanda-attachment", survey_number: "70/5", district: "Kalaburagi", taluk: "Alanda",
+      village: "Alanda", size_acres: 3.3, land_use: "Agricultural", seller: "Gurunath Sajjan", intent: "agricultural",
+      rtc: { holders: ["Gurunath Sajjan"], class: "agricultural", extent_acres: 3.3 },
+      chain: [
+        { owner: "Gurunath Sajjan", from: 2004, to: null, instrument: "sale", registered: true, mutated: true, doc: "ALD-1-00982-2004" }
+      ],
+      ec: [
+        { kind: "attachment", desc: "Attachment before judgment — transfer restrained", holder: "Senior Civil Judge, Kalaburagi", year: 2025, state: "active" }
+      ],
+      survey: { record_extent: 3.3, sketch_extent: 3.3, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-BDR-1580", slug: "bhalki-pending-suit", survey_number: "158", district: "Bidar", taluk: "Bhalki",
+      village: "Bhalki", size_acres: 2.7, land_use: "Agricultural", seller: "Anita Kulkarni", intent: "agricultural",
+      rtc: { holders: ["Anita Kulkarni"], class: "agricultural", extent_acres: 2.7 },
+      chain: [
+        { owner: "Shivaraj Biradar", from: 1999, to: 2015, instrument: "sale", registered: true, mutated: true, doc: "BLK-1-00760-1999" },
+        { owner: "Anita Kulkarni", from: 2015, to: null, instrument: "sale", registered: true, mutated: true, doc: "BLK-1-03218-2015" }
+      ],
+      ec: [],
+      survey: { record_extent: 2.7, sketch_extent: 2.7, has_11e: true, encroach_acres: 0 }
+    },
+    {
+      id: "SD-MND-0060", slug: "srirangapatna-gramthana", survey_number: "Gramthana Site 6", district: "Mandya", taluk: "Srirangapattana",
+      village: "Srirangapatna", size_acres: 0.04, land_use: "Village site (panchayat record only)", seller: "Lakshmamma S.", intent: "residential",
+      rtc: null,
+      gramthana: { doc: "Gram panchayat e-swathu Form 9 / 11" },
+      chain: [
+        { owner: "Lakshmamma S.", from: 2016, to: null, instrument: "panchayat_entry", registered: false, mutated: false }
+      ],
+      ec: [],
+      survey: { record_extent: null, sketch_extent: null, has_11e: false, encroach_acres: 0, layout_missing: true }
+    },
+    {
+      id: "SD-CTA-0441", slug: "hiriyur-fabricated-deed", survey_number: "44/1", district: "Chitradurga", taluk: "Hiriyuru",
+      village: "Hiriyur", size_acres: 3.8, land_use: "Agricultural", seller: "Golden Acres Realty", intent: "residential",
+      rtc: { holders: ["Golden Acres Realty"], class: "agricultural", extent_acres: 3.8 },
+      chain: [
+        { owner: "Original holder (per deed recital)", from: 1968, to: 2005, instrument: "sale", registered: true, mutated: false, doc: "HRR-1-00412-1968" },
+        { owner: "M. Nagaraj", from: 2005, to: 2019, instrument: "sale", registered: true, mutated: true, doc: "HRR-1-01509-2005" },
+        { owner: "Golden Acres Realty", from: 2019, to: null, instrument: "sale", registered: true, mutated: true, doc: "HRR-1-03861-2019" }
+      ],
+      ec: [],
+      survey: { record_extent: 3.8, sketch_extent: 3.8, has_11e: true, encroach_acres: 0 }
     }
   ];
 
   /* Kaveri SRO index — registered document numbers that actually exist.
-     Built from every deed above EXCEPT the fabricated root deed. */
+     Built from every deed above EXCEPT the fabricated root deeds. */
+  const FABRICATED = new Set(["DVN-1-00871-1971", "HRR-1-00412-1968"]);
   const SRO_INDEX = new Set(
-    PLOTS.flatMap((p) => p.chain.map((t) => t.doc)).filter((d) => d && d !== "DVN-1-00871-1971")
+    PLOTS.flatMap((p) => p.chain.map((t) => t.doc)).filter((d) => d && !FABRICATED.has(d))
   );
 
   /* Court index — what an eCourts / revenue-court search would return.
@@ -391,7 +671,21 @@
     { case_no: "O.S. No. 145/2020", court: "Civil Judge, Kanakapura", type: "civil", filed: 2020, status: "disposed",
       parties: ["M. Devaraj", "Shivalingaiah"], survey: { district: "Bengaluru South", number: "145/8" }, summary: "Boundary dispute — compromised." },
     { case_no: "O.S. No. 59/2024", court: "Civil Judge, Nelamangala", type: "civil", filed: 2024, status: "pending",
-      parties: ["Muniraju K.", "Gowramma"], survey: { district: "Bengaluru North", number: "133" }, summary: "Injunction suit." }
+      parties: ["Muniraju K.", "Gowramma"], survey: { district: "Bengaluru North", number: "133" }, summary: "Injunction suit." },
+    { case_no: "O.S. No. 302/2024", court: "Civil Judge, Bhalki", type: "civil", filed: 2024, status: "pending",
+      parties: ["Mallikarjun Patil", "Shivaraj Biradar"], survey: null, district: "Bidar",
+      summary: "Declaration of title: the plaintiff says Shivaraj Biradar had already agreed to sell the land to him before the 2015 sale." },
+    { case_no: "O.S. No. 118/2025", court: "Senior Civil Judge, Kalaburagi", type: "civil", filed: 2025, status: "pending",
+      parties: ["Basavaraj Hiremath", "Gurunath Sajjan"], survey: null, district: "Kalaburagi",
+      summary: "Civil suit against the owner; the plaintiff has secured attachment of the owner's land pending the outcome." },
+    { case_no: "LRF No. 87/1976", court: "Land Tribunal, Sagara", type: "tenancy", filed: 1976, status: "disposed",
+      parties: ["Manjunatha Naik", "Subraya Hegde"], survey: { district: "Shivamogga", number: "64" },
+      summary: "Form 7 tenancy claim — rejected by the Land Tribunal; order not carried into the RTC." },
+    // more decoys
+    { case_no: "O.S. No. 41/2023", court: "Civil Judge, Sirsi", type: "civil", filed: 2023, status: "pending",
+      parties: ["Ganapati Hegde K.", "Ramachandra Naik"], survey: { district: "Uttara Kannada", number: "201" }, summary: "Easement dispute over a footpath." },
+    { case_no: "O.S. No. 77/2024", court: "Civil Judge, Maddur", type: "civil", filed: 2024, status: "pending",
+      parties: ["Shivanna R.", "Kempamma"], survey: { district: "Mandya", number: "17/2" }, summary: "Partition suit." }
   ];
 
   global.SAFEDEED_RECORDS = { PLOTS, SRO_INDEX, COURT_INDEX };

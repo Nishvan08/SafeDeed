@@ -36,7 +36,7 @@ No build step, no dependencies, no server required.
 
 - **Form validation.** "Check a Plot" and "Check my land records" require their fields (survey no.,
   district, taluk / owner name) and show inline errors — an empty form no longer submits.
-- **27-example library** (`assets/js/data.js` → `PLOTS`), all peri-urban Bengaluru, filterable by
+- **50-example library** (`assets/js/records.js` → `PLOTS`) across 21 districts, filterable by
   verdict on the Check-a-Plot page. Real Karnataka failure modes: PTCL / granted land, un-mutated
   deeds, GPA-only sellers, missing co-owner consent, B-khata, Akrama-Sakrama, lapsed conversion,
   no 11E sub-division, lake / rajakaluve buffers, KIADB & NHAI acquisition, minor's share sold

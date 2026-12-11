@@ -133,7 +133,7 @@
     if (holders.length > 1) {
       const consenting = p.seller_capacity && p.seller_capacity.type === "joint" ? p.seller_capacity.consenting : holders.length;
       if (consenting < holders.length) {
-        out.push(F("major", `${holders.length - consenting} of ${holders.length} co-owners have not agreed to sell`,
+        out.push(F("major", `${holders.length - consenting} of ${holders.length} co-owners ${holders.length - consenting === 1 ? "has" : "have"} not agreed to sell`,
           `The RTC lists ${holders.join(", ")} jointly, with no partition. Every co-owner must join the sale deed, or the land must be partitioned first.`, "RTC"));
       }
     }
@@ -277,7 +277,7 @@
 
   /* ---------- runner ---------- */
   const missing = (label, p) => ({ status: "missing", summary: "no record found", findings: [F("missing", `No ${label} on file for Sy. ${p.survey_number}, ${p.taluk || ""} ${p.district}`.replace(/\s+/g, " "),
-    "This demo's record store only holds the 27 library plots. In production this check queries Bhoomi, Kaveri and eCourts directly.", "Record store")] });
+    "This demo's record store only holds the 50 library plots. In production this check queries Bhoomi, Kaveri and eCourts directly.", "Record store")] });
 
   async function run(plot, hooks) {
     hooks = hooks || {};
@@ -306,7 +306,7 @@
     if (!known) risk = "unverified";
     const list = (arr) => arr.slice(0, 3).map((f) => f.title).join("; ") + (arr.length > 3 ? `; and ${arr.length - 3} more` : "");
     const verdict = risk === "unverified"
-      ? `There is no RTC, deed or EC on file for this survey number, so title, charges and legal eligibility could not be checked. The court index was searched by survey number${plot.seller && plot.seller !== "—" ? " and the seller's name" : ""}, and the location was checked against real map data. Try one of the 27 library plots to see a complete report.`
+      ? `There is no RTC, deed or EC on file for this survey number, so title, charges and legal eligibility could not be checked. The court index was searched by survey number${plot.seller && plot.seller !== "—" ? " and the seller's name" : ""}, and the location was checked against real map data. Try one of the 50 library plots to see a complete report.`
       : risk === "high"
         ? `${crit.length} blocking problem${crit.length > 1 ? "s" : ""} found: ${list(crit)}.${maj.length ? ` Plus ${maj.length} more issue${maj.length > 1 ? "s" : ""} to fix.` : ""}`
         : risk === "medium"
